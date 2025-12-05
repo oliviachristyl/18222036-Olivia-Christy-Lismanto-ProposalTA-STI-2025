@@ -1,0 +1,163 @@
+% ==========================================
+% BAB IV DESAIN KONSEP SOLUSI
+% ==========================================
+\chapter{DESAIN KONSEP SOLUSI}
+\label{chap:desain-konsep-solusi}
+Bagian ini menyajikan proses perancangan solusi desain yang dikembangkan berdasarkan hasil analisis kebutuhan pengguna pada tahap sebelumnya. Pada proposal tugas akhir, penulisan bab ini masih berdasarkan data sekunder, yaitu hasil riset yang telah dikaji pada \ref{chap:studi-literatur} dan \ref{chap:analisis-masalah} sebelumnya, sehingga masih berupa hipotesa yang perlu divalidasi lebih lanjut pada penelitian berikutnya. Menurut kerangka pada pendekatan \textit{UCD}, bab ini hanya mencakup dua tahap dari \textit{UCD}, yaitu \textit{Design Solutions} dan \textit{Evaluate Against Requirements}. Pada bagian ini dijelaskan bagaimana konsep solusi \textit{Compare} dirumuskan dan digambarkan, bagaimana alur interaksi baru dibentuk, bagaimana perbedaannya dengan sistem yang ada saat ini, serta perumusan \textit{usability goal} dan \textit{user experience goal}. Proses desain dilakukan secara bertahap melalui pembuatan \textit{wireframe}, \textit{low-fidelity prototype}, dan \textit{high-fidelity prototype} menggunakan \textit{Figma}. Melalui tahapan ini, keluaran yang diharapkan adalah rancangan solusi yang terstruktur, intuitif, dan mampu meningkatkan efisiensi serta kebermanfaatan pengalaman pengguna dalam melakukan perbandingan produk.
+
+\section{Perancangan Solusi Desain (\textit{Design Solutions})}
+Bagian ini menjabarkan bagaimana temuan penelitian diterjemahkan menjadi rancangan solusi. Fokusnya adalah mengembangkan fitur dan alur yang langsung menjawab kebutuhan, hambatan, dan ekspektasi pengguna yang ditemukan pada tahap sebelumnya.
+
+\subsection{Proses Penentuan Solusi}
+
+Dalam proses desain, terdapat empat pendekatan utama yang sering digunakan, yaitu \textit{Activity-Centered Design (ACD)}, \textit{System Design}, \textit{Genius Design}, dan \textit{User-Centered Design (UCD)}. \textit{ACD} memulai desain dari analisis aktivitas dan alur kerja. Pendekatan ini mengutamakan konsistensi proses karena aktivitas dianggap lebih stabil daripada preferensi pengguna individu. \textit{System Design} berfokus pada struktur besar sistem, hubungan antar-komponen, serta bagaimana tiap bagian bekerja secara terintegrasi. Pendekatan ini sangat sesuai untuk proyek yang memiliki arsitektur teknis kompleks atau melibatkan banyak \textit{stakeholder}. 
+
+Berbeda dari itu, \textit{Genius Design} bergantung pada intuisi dan pengalaman desainer. Pendekatan ini cepat, tetapi risikonya tinggi karena minim validasi pengguna. Sebaliknya, \textit{UCD} menempatkan pengguna sebagai pusat proses desain. Keputusan dibuat berdasarkan riset kebutuhan, konteks, dan perilaku pengguna, serta divalidasi melalui pengujian berulang. Jika dibandingkan, \textit{ACD} lebih cocok untuk aktivitas yang stabil dan rutin, \textit{System Design} pada konsistensi sistem, \textit{Genius Design} pada kecepatan, namun \textit{UCD} unggul pada akurasi pemenuhan kebutuhan pengguna dan relevansi solusi. Dalam proses merancang suatu solusi, penting untuk memastikan bahwa tujuan, karakteristik, serta konteks interaksi pengguna menjadi pertimbangan utama agar arah desain yang dihasilkan benar-benar relevan dengan kebutuhan nyata pengguna. Pemahaman yang berangkat dari sudut pandang pengguna ini memungkinkan perancangan dilakukan secara lebih terarah, tepat sasaran, dan mampu menjawab permasalahan yang muncul dalam proses penggunaan sistem. Dengan demikian, analisis komparatif akan dilakukan terhadap keempat pendekatan melalui aspek evaluasi yang berkaitan kebutuhan tersebut.
+
+\begin{longtable}{| p{4cm} | p{2cm} | p{2cm} | p{2cm} | p{2cm} |}
+	\caption{Decision Matrix Metode Pendekatan Desain}\label{tbl:decisionmatrix} \\
+	\hline
+	\textbf{Aspek Evaluasi} & \textbf{\textit{UCD}} & \textbf{\textit{ACD}} & \textbf{\textit{System Design}} & \textbf{\textit{Genius Design}} \\ \hline
+	\endfirsthead
+	\caption{Decision Matrix Metode Pendekatan Desain (lanjutan)} \\
+	\hline
+	\textbf{Aspek Evaluasi} & \textbf{\textit{UCD}} & \textbf{\textit{ACD}} & \textbf{\textit{System Design}} & \textbf{\textit{Genius Design}} \\ \hline
+	\endhead
+	\hline \multicolumn{5}{r}{\textit{Bersambung ke halaman berikutnya}} \\
+	\endfoot
+	\hline
+	\endlastfoot
+	Fokus pada Kebutuhan Pengguna & 5 & 3 & 2 & 1 \\
+	\hline
+	Risiko Bias Desain & 1 & 3 & 3 & 5 \\
+	\hline
+	Kecepatan Pengembangan & 3 & 3 & 2 & 5 \\
+	\hline
+	Akurasi Solusi terhadap Masalah Nyata & 5 & 4 & 4 & 2 \\
+	\hline
+	Cocok untuk Proyek Berbasis UX & 5 & 3 & 2 & 1 \\
+	\hline
+	Total & 19 & 16 & 13 & 14 \\
+\end{longtable}
+
+Berdasarkan analisis komparatif keempat pendekatan, penilaian dilakukan menggunakan beberapa aspek evaluasi seperti fokus pada kebutuhan pengguna, risiko bias, kecepatan pengembangan, serta kecocokan dengan proyek berbasis UX. Setelah seluruh aspek diberi skor 1--5 (skor 1 adalah skor terendah dan skor 5 adalah skor tertinggi), hasil perhitungan menunjukkan bahwa \textit{User-Centered Design (UCD)} memperoleh skor total tertinggi dibandingkan \textit{ACD}, \textit{System Design}, maupun \textit{Genius Design}. \textit{UCD} unggul karena mampu menghasilkan solusi yang paling akurat dalam menjawab kebutuhan pengguna, didukung proses riset yang sistematis, serta validasi berulang melalui interaksi langsung dengan pengguna. Dengan mempertimbangkan tingginya kompleksitas kebutuhan pengguna dalam proyek ini, serta pentingnya kejelasan masalah yang benar-benar berasal dari pengalaman pengguna, maka pendekatan yang dipilih adalah \textit{UCD} sebagai landasan utama dalam proses desain.
+
+Dalam proses \textit{UCD}, penelitian kualitatif dan kuantitatif akan digunakan secara komplementer. Pendekatan kualitatif digunakan untuk memahami konteks, motivasi, masalah, dan perilaku pengguna secara mendalam. Hasil kualitatif memberikan gambaran ``mengapa'' pengguna mengalami masalah tertentu. Pendekatan kuantitatif digunakan untuk mengukur pola, tren, dan performa solusi dalam skala besar. Data kuantitatif menjelaskan ``seberapa banyak'', ``seberapa sering'', dan ``seberapa besar'' dampak dari setiap keputusan desain. Kedua metode ini akan diperkuat melalui pengumpulan data langsung dari pengguna sasaran, yaitu melalui survei dan wawancara. Dengan menggabungkan keduanya, proses desain menjadi lebih kuat, kualitatif memunculkan \textit{insight} dan kuantitatif mengonfirmasi keputusan.
+
+\subsubsection{Alternatif Solusi}
+
+Pada bagian ini dijelaskan alternatif rancangan desain interaksi untuk fitur perbandingan produk yang akan dikembangkan pada aplikasi Shopee. Penyusunan solusi ini berbasis temuan kebutuhan pengguna, khususnya kesulitan menilai produk ketika harus membuka banyak halaman sekaligus. Alternatif metafora berikut dibuat dengan mengacu pada perilaku pengguna \textit{e-commerce} serta perbandingan fitur serupa yang telah diimplementasikan oleh beberapa platform global.
+
+\begin{enumerate}
+	\item \textbf{Metafora ``Tabel Perbandingan Best Buy''}
+	
+	\begin{figure}[h]
+		\centering
+		\captionsetup{justification=centering}
+		\includegraphics[width=0.7\textwidth]{image/bestbuy.png}
+		\caption{Gambaran fitur \textit{compare} Best Buy}
+		\label{gambar:bestbuy}
+	\end{figure}
+	
+	Metafora ini terinspirasi dari cara \textit{Best Buy} menampilkan beberapa produk elektronik secara berdampingan. Dalam metafora ini, pengguna Shopee dapat ``meletakkan'' produk yang dipilih ke dalam satu rak perbandingan. Setiap produk ditampilkan dalam bentuk \textit{product card} lengkap dengan poin informasi inti seperti harga, \textit{rating}, spesifikasi teknis, variasi, ongkir, dan penilaian. Tampilan penyajian menggunakan format tabel horizontal, sehingga pengguna dapat melihat perbedaan antarproduk secara langsung tanpa membuka banyak \textit{tab}. Posisi produk paling baru yang ditambahkan akan muncul di sisi kiri sebagai prioritas, sementara pengguna juga dapat mengubah urutan produk sesuai preferensi. Pendekatan ini membantu pengguna mengambil keputusan lebih cepat, terutama untuk kategori seperti elektronik, \textit{gadget}, alat rumah tangga, hingga kecantikan.
+	
+	\item \textbf{Metafora ``Tabel Perbandingan IKEA''}
+	
+	\begin{figure}[h]
+		\centering
+		\captionsetup{justification=centering}
+		\includegraphics[width=0.7\textwidth]{image/ikea.png}
+		\caption{Gambaran fitur \textit{compare} IKEA}
+		\label{gambar:ikea}
+	\end{figure}
+	
+	Metafora ini mengambil konsep dari \textit{IKEA} yang menampilkan produk dalam konteks visual dan konfigurasi. Dalam versi adaptasi untuk Shopee, pengguna dapat melihat produk yang dibandingkan dalam tampilan \textit{grid visual} yang lebih fokus pada estetika, seperti foto produk, variasi warna, ukuran, dan gaya desain. Metafora ini cocok untuk kategori produk yang pemilihannya sangat visual seperti furniture rumah, dekorasi, fashion, dan aksesoris. Pendekatan ini membuat proses membandingkan tampilan produk menjadi lebih intuitif dan menarik bagi pengguna yang menitikberatkan keputusan pembelian pada aspek estetika.
+\end{enumerate}
+
+\subsubsection{Analisis Pemilihan Solusi}
+
+Penentuan solusi dengan metodologi tertentu, misalnya \textit{AHP}, \textit{BSC}, dan lain-lain, sesuai dengan topik tugas akhir (konsultasikan dengan pembimbing).  Untuk menentukan pendekatan metafora yang paling sesuai dalam perancangan fitur perbandingan produk di Shopee, digunakan metode \textit{Analytical Hierarchy Process (AHP)} karena mampu memberikan penilaian terstruktur berdasarkan prioritas kebutuhan pengguna. Metode ini memungkinkan pengambilan keputusan multi-kriteria yang sistematis, di mana kriteria seperti kelengkapan informasi (\textit{completeness of information}), kejelasan perbandingan (\textit{clarity of comparison}), kemudahan navigasi (\textit{navigational simplicity}), dan visual yang intuitif (\textit{visual intuitiveness}) dievaluasi melalui perbandingan berpasangan. Metode \textit{AHP} sangat tepat digunakan dalam konteks ini karena telah terbukti efektif dalam proses pengambilan keputusan yang melibatkan aspek subjektif pengguna, seperti dalam penelitian \textit{UX}. Sebagai contoh, penerapan \textit{AHP} untuk merumuskan kriteria utama dalam pengalaman pengguna pada aplikasi \textit{Learning Management System} (Utami \& Fitriani, 2022). Selain itu, \textit{AHP} juga digunakan dalam studi kelayakan layanan \textit{e-commerce} untuk menentukan prioritas fitur platform berdasarkan perspektif konsumen (\textit{MCIT Journal}, 2024).
+
+Perhitungan \textit{AHP} dilakukan dengan membandingkan empat kriteria, yaitu \textit{completeness of information}, \textit{clarity of comparison}, \textit{navigational simplicity}, dan \textit{visual intuitiveness}, secara berpasangan. Hasil \textit{pairwise comparison} menghasilkan bobot akhir berupa \textit{completeness} (0,30), \textit{clarity} (0,27), \textit{navigational simplicity} (0,23), dan \textit{visual intuitiveness} (0,20) dengan \textit{Consistency Ratio} sebesar 0,07, menandakan penilaian yang konsisten.  
+
+Masing-masing metafora kemudian dinilai melalui skala nilai terbesar:
+\begin{enumerate}
+	\item Best Buy memperoleh skor \textit{completeness} (8), \textit{clarity} (7), \textit{navigational simplicity} (6), dan \textit{visual intuitiveness} (5,8), yang menghasilkan total 6,83.
+	\item IKEA dinilai dengan skor \textit{completeness} (6), \textit{clarity} (6,8), \textit{navigational simplicity} (8), dan \textit{visual intuitiveness} (6,77), yang juga menghasilkan total 6,83.
+\end{enumerate}
+
+Kesamaan nilai akhir ini menunjukkan bahwa tidak ada metafora yang benar-benar dominan.
+
+\begin{figure}[h]
+	\centering
+	\captionsetup{justification=centering}
+	\includegraphics[width=0.7\textwidth]{image/ahp.png}
+	\caption{Diagram \textit{AHP} Pemilihan Alternatif Solusi}
+	\label{gambar:ahp}
+\end{figure}
+
+Hasil perhitungan \textit{AHP} menunjukkan bahwa tidak ada satu metafora yang benar-benar unggul di seluruh kriteria. Metafora Best Buy lebih unggul pada aspek \textit{completeness of information} dan \textit{clarity of comparison} karena menyajikan spesifikasi, harga, \textit{rating}, dan ongkir dalam format berdampingan yang sangat jelas dan mudah dipindai. Sedangkan, metafora IKEA unggul pada aspek \textit{navigational simplicity} dan \textit{visual intuitiveness} berkat tampilan visual yang bersih dan alur bertahap yang memudahkan pengguna berpindah dari pemilihan produk sampai melihat hasil perbandingan.
+
+Karena tiap metafora kuat pada dimensi yang berbeda, \textit{AHP} menghasilkan rekomendasi akhir berupa pendekatan \textit{hybrid}. Desain gabungan ini memanfaatkan struktur perbandingan versi Best Buy yang informatif dan detail, sekaligus mengadopsi navigasi dan visual desain versi IKEA yang lebih ringan, bersih, terarah, dan intuitif. Pendekatan \textit{hybrid} dinilai paling relevan untuk fitur perbandingan produk Shopee karena mampu menggabungkan kedalaman informasi dengan kemudahan interaksi, sehingga mempercepat proses pengambilan keputusan dan menghadirkan pengalaman komparasi yang lebih modern, rapi, dan \textit{user-friendly} sesuai standar \textit{e-commerce} saat ini.
+
+\subsection{Gambaran Alur Kerja Konsep Solusi}
+Konsep solusi fitur perbandingan produk di Shopee dirancang dengan alur interaksi yang sederhana dan intuitif. Dimulai dari tampilan setiap \textit{product card}, pengguna disediakan sebuah opsi “\textit{Compare}” yang memungkinkan mereka menandai produk mana saja yang ingin dimasukkan ke dalam daftar perbandingan. Mekanisme ini mengikuti pendekatan Best Buy yang memungkinkan pemilihan produk bisa langsung dari tampilan awal tanpa harus membuka halaman detail satu per satu. Pengguna juga dapat dengan mudah membatalkan pilihan jika ada produk yang ingin dihapus dari daftar tersebut. Setelah memilih dua atau lebih produk, pengguna melanjutkan ke halaman perbandingan produk melalui opsi yang tersedia. Sistem kemudian akan menampilkan halaman perbandingan khusus yang menyajikan setiap produk dalam tampilan yang bersih, terstruktur, dan terinspirasi oleh gaya visual intuitif ala IKEA. Pada halaman ini, berbagai atribut informasi penting disajikan secara sejajar sehingga memudahkan pengguna melihat perbedaannya. Proses penambahan maupun penghapusan produk dapat dilakukan kapan saja, sehingga pengguna dapat dengan fleksibel meninjau alternatif hingga merasa yakin memilih produk paling sesuai.
+
+\begin{figure}[h]
+	\centering
+	\captionsetup{justification=centering}
+	\includegraphics[width=0.7\textwidth]{image/flow_tobe.png}
+	\caption{Alur kerja solusi}
+	\label{gambar}
+\end{figure}
+
+Konsep ini mengadopsi struktur komparatif yang informatif seperti pada Best Buy, namun tetap mempertahankan tampilan visual yang bersih dan alur interaksi intuitif ala IKEA. Pengguna dapat dengan mudah menambahkan atau menghapus produk dari tabel perbandingan dan menelusuri tampilan tersebut untuk melihat lebih banyak detail. Sistem juga menyediakan penanda visual untuk menyoroti fitur atau spesifikasi yang berbeda secara signifikan, sehingga pengguna dapat menangkap perbedaan penting dalam waktu singkat tanpa harus membaca seluruh informasi satu per satu.
+
+Secara keseluruhan, model konseptual ini menggambarkan alur interaksi yang terintegrasi, di mana proses memilih produk, meninjau perbandingan, memahami perbedaan, hingga mengambil keputusan pembelian dapat dilakukan secara terstruktur dalam satu pengalaman yang utuh. Desain solusi ini tidak hanya menyederhanakan proses evaluasi produk sehingga keputusan yang diambil menjadi lebih cepat, informasional, dan sesuai dengan tujuan penggunaan dalam konteks \textit{e-commerce} modern.
+
+\subsection{Perbandingan Desain Konsep Solusi dan Sistem Saat Ini}
+\begin{figure}[h]
+	\centering
+	\captionsetup{justification=centering}
+	\includegraphics[width=0.7\textwidth]{image/perbandingan_solusi.png}
+	\caption{Perbandingan alur produk sistem saat ini dan konsep solusi}
+	\label{gambar}
+\end{figure}
+
+Pada sistem Shopee saat ini, pengguna tidak memiliki mekanisme perbandingan produk yang terintegrasi secara langsung di dalam antarmuka pencarian maupun halaman hasil produk. Jika ingin membandingkan dua atau lebih produk, pengguna harus membuka tiap halaman produk secara terpisah, mengingat informasinya, atau berpindah-pindah tab untuk melakukan perbandingan manual. Proses ini cenderung tidak efisien karena memakan waktu dan membuat alur pencarian menjadi terpecah-pecah.
+
+Konsep solusi yang diusulkan menawarkan alur yang jauh lebih terstruktur dan efisien. Pengguna dapat menandai produk langsung dari tampilan \textit{product card}, menambah atau membatalkan pilihan dengan cepat, dan mengakses halaman perbandingan tanpa meninggalkan konteks pencarian. Pada halaman komparasi, sistem menyajikan atribut penting dari tiap produk secara sejajar dalam tampilan yang bersih dan terstruktur, sehingga perbedaan dapat dilihat lebih cepat dan lebih jelas. Dengan pendekatan ini, proses membandingkan produk yang sebelumnya memerlukan banyak langkah kini menjadi lebih ringkas, efisien, dan mendukung pengguna dalam membuat keputusan pembelian dengan lebih mudah.
+
+\section{Rencana Evaluasi (\textit{Evaluate Against Requirements})}
+
+Evaluasi dilakukan untuk menilai sejauh mana rancangan fitur \textit{Compare} mampu meningkatkan efisiensi dan \textit{user experience} (\textit{UX}) pengguna dalam membandingkan produk di Shopee. Evaluasi direncanakan akan dilakukan melalui metode wawancara 1-on-1 untuk memastikan pemahaman pengguna terhadap alur fitur yang dirancang, sekaligus menggali umpan balik mendalam mengenai kejelasan informasi, kemudahan navigasi, dan relevansi elemen antarmuka. Dalam sesi ini, pengguna diminta mencoba \textit{prototype} secara langsung, kemudian menjelaskan pengalaman mereka, bagian mana yang mudah atau membingungkan, serta apakah fitur tersebut membantu proses perbandingan produk. Pendekatan ini dipilih karena wawancara 1-on-1 memungkinkan peneliti mengamati perilaku pengguna secara langsung dan umpan baliknya. Melalui evaluasi ini, peneliti dapat mengidentifikasi area yang perlu disempurnakan sebelum solusi diimplementasikan lebih lanjut.
+
+\begin{enumerate}
+	\item Metode Pengujian
+	\begin{enumerate}
+		\item \textit{Usability Testing}
+		
+		Pengujian ini dilakukan terhadap beberapa responden yang merupakan pengguna aktif Shopee. Setiap responden akan diminta menyelesaikan beberapa skenario tugas, seperti menambahkan produk ke daftar perbandingan, membaca hasil perbandingan, dan memilih produk yang diinginkan.
+		
+		Selama pengujian, akan diukur:
+		\begin{enumerate}
+			\item \textit{Time on Task}, waktu yang dibutuhkan pengguna untuk menyelesaikan satu tugas perbandingan.
+			\item \textit{Reduction in Navigation Steps}, perbandingan jumlah langkah yang diperlukan untuk mencapai tujuan sebelum dan sesudah rancangan diterapkan.
+		\end{enumerate}
+		
+		\item \textit{Single Ease Question (SEQ)}
+		
+		Setiap kali partisipan menyelesaikan satu tugas utama, mereka akan menjawab pertanyaan tunggal tentang tingkat kemudahan tugas tersebut (“Seberapa mudah atau sulit tugas ini untuk diselesaikan?”) dengan skala Likert 1–7. SEQ digunakan untuk mengukur persepsi pengguna terhadap tingkat kesulitan tugas secara langsung dan \textit{real-time}. Data SEQ dapat memberikan umpan balik cepat mengenai bagian antarmuka yang paling membutuhkan perbaikan.
+		
+		\item \textit{System Usability Scale (SUS)}
+		
+		Setelah uji tugas selesai, pengguna akan diminta mengisi kuesioner SUS untuk menilai kemudahan penggunaan sistem secara subjektif yang mengukur seberapa membantu produk ini bagi pengguna.
+	\end{enumerate}
+	
+	\item Kriteria Keberhasilan
+	\begin{enumerate}
+		\item Nilai SUS $\geq$ 70, menunjukkan tingkat kegunaan sistem tergolong baik.
+		\item \textit{Time on Task} berkurang minimal 25--30\% dibanding alur lama (perbandingan manual antar produk).
+		\item Mayoritas responden ($\geq$80\%) menyatakan bahwa fitur \textit{Compare} membantu dan mempersingkat waktu pengambilan keputusan.
+	\end{enumerate}
+\end{enumerate}

@@ -1,0 +1,195 @@
+% ============================================================================================
+% BAB III ANALISIS MASALAH
+% Pembagian subbab tidak rigid dan dapat bervariasi. Bab ini minimal berisi analisis kebutuhan
+% fungsional dan nonfungsional, analisis berbagai alternatif solusi yang dapat ditawarkan, dan
+% metode pemilihan solusi yang diusulkan.
+% ============================================================================================
+\chapter{ANALISIS MASALAH}
+\label{chap:analisis-masalah}
+Bab ini membahas perencanaan pengumpulan dan data proses analisis untuk mengidentifikasi permasalahan yang muncul dari sisi desain interaksi pada fitur pencarian dan pemesanan produk pada aplikasi \textit{Shopee}, yang menjadi fokus utama penelitian. Pada proposal tugas akhir, penulisan bab ini masih berdasarkan data sekunder, yaitu hasil riset yang telah dikaji pada \ref{chap:studi-literatur} sebelumnya, sehingga masih berupa hipotesa yang perlu divalidasi lebih lanjut pada penelitian berikutnya. Menurut kerangka pada pendekatan \textit{UCD}, bab ini mencakup dua tahap dari \textit{UCD} yaitu \textit{Understand context of use} dan \textit{Specify User Requirements}. Tahapan-tahapan ini menjadi dasar dalam memahami faktor-faktor yang memengaruhi pengalaman pengguna secara keseluruhan. Hasil dari analisis ini akan digunakan sebagai landasan dalam perancangan solusi desain yang lebih intuitif dan responsif terhadap perilaku serta ekspektasi pengguna \textit{Shopee}.
+
+\section{Perencanaan Awal}
+Bagian ini menjelaskan dasar perancangan yang meliputi penentuan cakupan elemen yang perlu dikaji serta perencanaan detail terkait eksekusi pengumpulan data yang dibutuhkan. Tahap ini menjadi fondasi untuk memastikan proses \textit{UCD} selanjutnya selaras dengan konteks penggunaan dan tujuan pengembangan.
+
+\subsection{Cakupan Kajian}
+Subbab ini menjelaskan batasan ruang lingkup penelitian yang mencakup aspek domain yang diperbaiki, karakteristik pengguna yang menjadi target, serta lingkungan atau konteks platform tempat solusi akan dikembangkan. Ketiga aspek ini penting untuk memastikan bahwa proses analisis dan desain tetap terarah, relevan, dan sesuai dengan kebutuhan pengguna yang sebenarnya.
+
+\vspace{0.5\baselineskip}
+\begin{enumerate}
+	\item \textbf{Domain Perbaikan Desain} \\
+	Penelitian ini berfokus pada perbaikan alur interaksi pengguna dalam proses perbandingan dan pemilihan produk pada Shopee yang masih manual dengan membuat desain fitur \textit{product comparison} dalam konteks platform \textit{e-commerce}. Fokus ini menunjukkan bahwa pengguna Shopee masih mengalami kendala dalam aspek kejelasan informasi dan efisiensi proses pencarian produk (Shania, M., \& Tranggono, T. 2024). Domain ini dipilih karena proses membandingkan produk merupakan salah satu tahapan paling penting dalam pengambilan keputusan pembelian, namun pada sistem saat ini masih membutuhkan banyak langkah manual sehingga menurunkan efisiensi dan pengalaman pengguna. Dengan membatasi penelitian pada domain perbandingan produk, perancangan dapat difokuskan pada peningkatan kemudahan, kejelasan informasi, serta alur interaksi yang lebih ringkas dan terstruktur.
+	
+	\item \textbf{Target Pengguna} \\
+	Penentuan target pengguna dalam penelitian ini mengacu pada prinsip \textit{ISO 9241-210}, yang menekankan bahwa karakteristik pengguna yang perlu dianalisis adalah aspek yang berpengaruh langsung terhadap tugas, kebutuhan, dan interaksi. Berdasarkan prinsip tersebut, target pengguna penelitian ini difokuskan pada dua karakteristik utama yang berdampak langsung pada kebutuhan desain fitur perbandingan produk. Pertama, pengguna dengan frekuensi penggunaan \textit{e-commerce} yang tinggi, karena kelompok ini lebih sering menghadapi proses evaluasi banyak produk sekaligus. Kedua, pengguna dengan perilaku belanja yang berorientasi pada perbandingan, seperti membandingkan harga, \textit{rating}, spesifikasi, serta sering membuka banyak tab produk. Dengan menetapkan target berdasarkan karakteristik yang memengaruhi konteks penggunaan, penelitian dapat memastikan bahwa rancangan fitur ``\textit{Compare}'' benar-benar relevan, tepat sasaran, dan mengikuti panduan \textit{UCD} sesuai \textit{ISO 9241-210}.
+	
+	\item \textbf{Lingkup Lingkungan Sistem} \\
+	Solusi desain ini dibangun dalam konteks aplikasi dan ekosistem Shopee, yang nantinya dirancang sebagai fitur atau halaman baru yang terintegrasi dengan alur pencarian dan eksplorasi produk. Lingkup ini ditetapkan karena area tersebut merupakan titik kontak utama yang memengaruhi bagaimana pengguna memilih, mengevaluasi, dan membandingkan produk. Dengan menetapkan lingkup pada antarmuka pencarian dan komparasi Shopee, penelitian dapat menjaga fokus pada area yang paling berkontribusi terhadap efisiensi proses belanja serta menghindari perluasan ke fitur lain yang berada di luar prioritas analisis.
+	
+\end{enumerate}
+
+\subsection{Rencana User atau Data Gathering}
+Pada tahap ini, penelitian menyusun rencana \textit{user} atau \textit{data gathering} untuk mendapatkan pemahaman awal mengenai karakter pengguna, konteks penggunaan, serta kebutuhan yang muncul saat mencari dan membandingkan produk di Shopee. Rencana ini mencakup apa yang ingin diketahui, data apa yang dibutuhkan, siapa respondennya, dan bagaimana proses pengumpulannya dilakukan.
+
+\begin{enumerate}
+	\item \textbf{Informasi atau Data yang Diperlukan} \\
+	Data yang perlu dikumpulkan mengacu pada cakupan kajian yang telah ditetapkan sebelumnya, terutama untuk memahami konteks penggunaan fitur perbandingan produk.
+	\begin{enumerate}
+		\item Karakteristik pengguna yang relevan, seperti pola perilaku belanja dan frekuensi penggunaan \textit{e-commerce}, karena hal ini memengaruhi kebutuhan desain dan cara pengguna melakukan perbandingan produk.
+		\item Masalah yang dialami pengguna pada alur perbandingan produk saat ini, termasuk kesulitan dalam mengakses informasi, langkah-langkah manual, atau hambatan dalam membuat keputusan pembelian.
+		\item Alur proses bisnis pengguna, yaitu urutan langkah pengguna ketika membandingkan produk, untuk memastikan rancangan sesuai konteks penggunaan sebenarnya.
+	\end{enumerate}
+	
+	\item \textbf{Sumber Informasi atau Responden} \\
+	Informasi akan diperoleh dari pengguna yang sesuai dengan kriteria target, yaitu:
+	\begin{enumerate}
+		\item Pengguna aktif \textit{e-commerce}, khususnya mereka yang sering melakukan perbandingan produk sebelum membeli.
+		\item Pengguna yang menampilkan perilaku seperti: membandingkan harga, membaca ulasan, membuka banyak tab produk, atau meninjau spesifikasi. 
+	\end{enumerate}
+	\vspace{0.5\baselineskip}
+	Kelompok ini dipilih karena mereka paling relevan dengan fitur perbandingan produk dan mampu memberikan \textit{insight} langsung terkait masalah serta kebutuhan desain.
+	
+	\item \textbf{Metode Pengumpulan Data} \\
+	Pengumpulan data direncanakan melalui beberapa metode:
+	\begin{enumerate}
+		\item \textit{Kuesioner}, untuk memperoleh data perilaku belanja, preferensi pengguna, serta kebutuhan dasar terkait perbandingan produk dalam skala yang lebih luas.
+		\item \textit{Observasi} terhadap penggunaan aplikasi \textit{e-commerce}, untuk mengonfirmasi alur proses bisnis pengguna dan mengidentifikasi kendala nyata dalam langkah-langkah perbandingan produk. Observasi ini dilakukan melalui komentar, ulasan, dan diskusi pengguna yang tersedia secara publik di berbagai platform.
+	\end{enumerate}
+	\vspace{0.5\baselineskip}
+	Metode-metode ini dipilih karena mampu memberikan gambaran menyeluruh mengenai kebutuhan, masalah, dan konteks penggunaan yang diperlukan dalam penyusunan \textit{requirement} serta perancangan sistem.
+\end{enumerate}
+
+\section{Pemahaman Konteks Penggunaan (\textit{Understand context of use})}
+Pada bagian ini dilakukan pemahaman menyeluruh terhadap konteks penggunaan fitur perbandingan produk di aplikasi Shopee, mencakup bagaimana pengguna menelusuri, membuka, dan membandingkan produk-produk sejenis sebelum mengambil keputusan pembelian. Proses ini dilakukan melalui observasi alur penggunaan, penyebaran survei, serta eksplorasi perilaku pengguna aktif Shopee untuk mengidentifikasi kebiasaan, preferensi, dan hambatan yang mereka alami, khususnya ketika harus membuka banyak halaman produk secara berulang. Hasil analisis ini menjadi dasar dalam penyusunan \textit{user persona}, \textit{user journey}, serta daftar permasalahan pengguna secara garis besar. Secara keseluruhan, tahap ini diharapkan memberikan gambaran konkret mengenai karakteristik pengguna, kebutuhan mereka terhadap proses perbandingan yang lebih efisien dan membantu, serta menjadi fondasi bagi perancangan fitur ``\textit{Compare}'' agar mampu menyederhanakan proses evaluasi dan pemilihan produk di Shopee.
+
+\subsection{Analisis Kondisi Saat Ini}
+Layanan \textit{e-commerce} kini menjadi bagian penting dari perilaku konsumen modern. Shopee, sebagai platform \textit{e-commerce} dengan pangsa kunjungan terbesar di Indonesia, menawarkan beragam produk dari berbagai toko. Namun, dalam proses pencarian dan pemilihan produk, pengguna sering menghadapi tantangan terkait efisiensi interaksi.
+
+Pengguna cenderung membandingkan produk-produk sejenis sebelum membeli untuk menemukan pilihan yang paling menguntungkan (Jodlbauer dan Riedl 2024). Pada Shopee, proses perbandingan ini masih dilakukan secara manual. Pengguna harus membuka produk satu per satu, kembali ke halaman sebelumnya, lalu membuka produk lain untuk membandingkan harga, \textit{rating}, variasi, hingga jumlah pembelian. Banyaknya toko yang menawarkan produk serupa dengan atribut yang berbeda-beda menyebabkan proses pencarian dan pemilihan produk menjadi tidak efisien.
+
+Berdasarkan data sekunder tersebut (hasil riset), hipotesa alur interaksi saat ini dapat digambarkan sebagai:
+
+\begin{figure}[h]
+	\centering
+	\captionsetup{justification=centering}
+	\includegraphics[width=0.7\textwidth]{image/flow_asis.png}
+	\caption{Flowchart perbandingan produk sistem saat ini}
+	\label{gambar}
+\end{figure}
+
+Alur berulang ini membuat pengguna menghabiskan waktu lebih lama untuk menemukan produk terbaik, terutama bagi mereka yang membandingkan banyak opsi. Kondisi ini berdampak pada turunnya efisiensi pencarian dan potensi menurunkan tingkat kemudahan pengguna dalam melakukan proses belanja daring secara keseluruhan.
+
+\subsection{Identifikasi Karakteristik Pengguna}
+Berdasarkan riset (Shania, M., \& Tranggono, T., 2024), hasil analisis terkait identifikasi karakteristik pengguna dapat dilihat pada \textit{user persona} dan \textit{user journey} sehingga mendukung perumusan \textit{usability} dan \textit{user experience goal} yang secara spesifik ingin dicapai.
+
+\subsubsection{User Persona}
+\textit{User persona} yang dikembangkan dalam penelitian ini berfokus pada karakteristik pembeli Shopee yang aktif membandingkan produk sebelum melakukan pembelian. Pengguna umumnya merupakan individu yang ingin mendapatkan produk dengan nilai terbaik, baik dari segi harga, kualitas, maupun reputasi toko. Mereka terbiasa menelusuri banyak pilihan, membaca ulasan, dan mempertimbangkan berbagai atribut sebelum menjatuhkan pilihan. Namun, tingginya volume produk serupa serta variasi harga dan spesifikasi membuat mereka sering kewalahan ketika harus meninjau informasi dari banyak halaman sekaligus. Persona ini mencerminkan pengguna yang menghargai efisiensi, menginginkan tampilan yang ringkas, serta membutuhkan bantuan visual dalam membedakan atribut produk. Mereka bukan hanya ingin menemukan produk yang tepat, tetapi juga ingin meyakinkan diri bahwa keputusan yang diambil adalah keputusan yang paling menguntungkan. Dengan memahami karakteristik ini, perancangan fitur dapat diarahkan untuk memenuhi kebutuhan mereka terhadap proses perbandingan yang cepat, mudah, jelas, dan tidak menguras waktu maupun kognisi.
+
+\subsubsection{User Journey}
+\textit{User journey} pada proses pencarian dan pemilihan produk di Shopee menggambarkan bagaimana pengguna melalui serangkaian langkah untuk menemukan produk yang paling sesuai sebelum membuat keputusan pembelian. Perjalanan dimulai ketika pengguna memasukkan kata kunci pada kolom pencarian dan menelusuri daftar produk yang ditampilkan. Setelah menemukan beberapa produk yang dianggap relevan, pengguna membuka halaman tiap produk satu per satu untuk membaca detail harga, spesifikasi, \textit{rating}, variasi, hingga riwayat penjualan. Proses ini kemudian berulang: pengguna kembali ke halaman hasil pencarian, membuka produk lain, lalu membandingkan informasi tersebut secara manual sambil mengingat atribut-atribut penting yang ingin dievaluasi. Ketika jumlah produk yang relevan sangat banyak dan setiap toko menawarkan keunggulan yang berbeda, perjalanan ini menjadi panjang, repetitif, dan memakan waktu. Pola interaksi yang tidak efisien ini menunjukkan bahwa pengguna membutuhkan alur yang lebih terstruktur dan ringkas, di mana proses melihat, membandingkan, dan mengevaluasi beberapa produk dapat dilakukan dalam satu tampilan yang jelas dan mudah dibaca. Dokumentasi \textit{user journey} ini menjadi dasar untuk memahami titik-titik friksi pengguna dan merancang solusi yang dapat menyederhanakan proses perbandingan produk secara signifikan.
+
+\subsection{Identifikasi Masalah Pengguna}
+Pengguna sistem Shopee terdiri dari pembeli (\textit{user}), penjual, dan kurir, namun pada penelitian ini fokus berada pada sisi pembeli yang melakukan proses perbandingan produk untuk menentukan produk yang ingin dibeli. Berdasarkan hasil eksplorasi alur pencarian dan pemesanan produk pada aplikasi Shopee, ditemukan pola perilaku umum pengguna ketika ingin membeli sebuah produk. Pengguna biasanya memulai pencarian dengan mengetik kata kunci tertentu, kemudian menelusuri daftar produk yang relevan. Setelah itu, mereka cenderung membuka beberapa halaman produk untuk membandingkan atribut dari produk yang serupa. Proses ini dilakukan berulang hingga pengguna yakin dengan pilihan yang paling sesuai dan menguntungkan.
+
+Namun, cara pengguna melakukan perbandingan masih sangat manual. Pengguna harus membuka halaman produk satu per satu, kembali ke halaman sebelumnya, lalu membuka produk lain untuk membandingkan informasi. Ketika jumlah produk serupa sangat banyak dan setiap toko menawarkan atribut yang berbeda, proses ini memakan waktu dan membuat pengalaman pemilihan produk menjadi tidak efisien.
+
+Berdasarkan perilaku tersebut dan hasil analisis dari eksplorasi dan riset terkait alur penggunaan Shopee saat ini, ditemukan adanya beberapa permasalahan fundamental yang menghambat kelancaran pengguna dalam proses pencarian dan pemilihan produk. Daftar permasalahan dirangkum pada tabel berikut.
+
+\begin{longtable}{| p{3cm} | p{10cm} |}
+	\caption{Daftar Permasalahan Pengguna}\label{tbl} \\
+	\hline
+	\textbf{ID} & \textbf{Permasalahan Pengguna} \\ \hline
+	\endfirsthead
+	
+	\caption{Daftar Permasalahan Pengguna (lanjutan)} \\
+	\hline
+	\textbf{ID} & \textbf{Permasalahan Pengguna} \\ \hline
+	\endhead
+	
+	\hline \multicolumn{2}{r}{\textit{Bersambung ke halaman berikutnya}} \\
+	\endfoot
+	
+	\hline
+	\endlastfoot
+	
+	M01 & Pengguna kesulitan membandingkan produk serupa karena harus membuka dan menutup banyak halaman secara manual sehingga proses perbandingan menjadi tidak efisien. \\
+	\hline
+	M02 & Pengguna sulit menentukan produk yang paling menguntungkan karena harus mengingat detail tiap produk tanpa bantuan tampilan perbandingan yang jelas dan terstruktur. \\
+	\hline
+	M03 & Jumlah produk serupa yang sangat banyak dengan informasi atribut bervariasi membuat proses pemilihan produk menjadi tidak efisien. \\
+	\hline
+	M04 & Aplikasi tidak memiliki tampilan ringkas yang memungkinkan pengguna melihat beberapa produk sekaligus untuk dibandingkan. \\
+\end{longtable}
+
+Untuk mencari solusi atas masalah-masalah tersebut, perlu disusun kebutuhan fungsional dan nonfungsional sistem yang diperlukan. Subbab berikut menjabarkan kebutuhan-kebutuhan tersebut.
+
+\section{Identifikasi Kebutuhan Pengguna (\textit{Specify user requirements})}
+Pada bagian ini dilakukan identifikasi kebutuhan pengguna sebagai dasar utama dalam merancang fitur perbandingan produk pada aplikasi Shopee. Berdasarkan hasil pengumpulan data dan analisis konteks penggunaan, kebutuhan pengguna dirumuskan dalam dua kategori utama, yaitu kebutuhan fungsional dan nonfungsional. Bagian ini juga mencakup analisis pemilihan pendekatan desain, evaluasi alternatif solusi, serta penentuan rancangan metafora yang paling sesuai menggunakan metode AHP. Output dari proses identifikasi ini meliputi daftar kebutuhan pengguna yang terstruktur, hasil keputusan pendekatan desain yang paling relevan (\textit{UCD}), serta rekomendasi solusi desain berupa pendekatan \textit{hybrid} yang menggabungkan kejelasan informasi dan kemudahan navigasi. Keseluruhan hasil ini menjadi fondasi bagi pengembangan desain interaksi yang lebih efektif, efisien, dan sesuai dengan cara pengguna membandingkan produk secara nyata.
+
+\subsection{Kebutuhan Fungsional}
+Kebutuhan fungsional dalam sistem ini berfokus pada kemampuan yang harus disediakan agar proses perbandingan produk menjadi lebih mudah, cepat, dan terstruktur bagi pengguna. Berdasarkan hasil riset dan eksplorasi alur perbandingan produk pada sistem \textit{existing} saat ini, berikut adalah daftar kebutuhan fungsional yang harus dipenuhi oleh sistem:
+
+\begin{longtable}{| p{3cm} | p{3cm} | p{8cm} |}
+	\caption{Daftar Kebutuhan Fungsional}\label{tbl:kebutuhanfungsional} \\
+	\hline
+	\textbf{Kode} & \textbf{Kebutuhan Fungsional} & \textbf{Deskripsi Singkat} \\
+	\hline
+	\endfirsthead
+	\caption{Daftar Kebutuhan Fungsional (lanjutan)} \\
+	\hline
+	\textbf{Kode} & \textbf{Kebutuhan Fungsional} & \textbf{Deskripsi Singkat} \\
+	\hline
+	\endhead
+	\hline \multicolumn{3}{r}{\textit{Bersambung ke halaman berikutnya}} \\
+	\endfoot
+	\hline
+	\endlastfoot
+	F01 & Tampilan perbandingan produk otomatis & Sistem menampilkan beberapa produk dalam satu layar tanpa perlu membuka banyak tab. \\
+	\hline
+	F02 & Manajemen daftar produk yang dibandingkan & Pengguna dapat menambah, menghapus, atau mengosongkan seluruh produk dari daftar perbandingan secara fleksibel. \\
+	\hline
+	F03 & Penyorotan perbedaan atribut & Sistem menandai atribut yang berbeda antar produk untuk memudahkan identifikasi. \\
+	\hline
+	F04 & Tabel atribut inti perbandingan & Sistem menampilkan atribut penting dalam format tabel sejajar. \\
+	\hline
+	F05 & Batas maksimum produk yang dapat dibandingkan & Sistem membatasi jumlah produk dalam perbandingan (misalnya maksimal 4) untuk menjaga keterbacaan. \\
+\end{longtable}
+
+Dengan adanya kebutuhan fungsional tersebut, sistem perbandingan produk perlu dirancang agar mampu menyajikan informasi secara lebih terstruktur, ringkas, dan mudah dievaluasi oleh pengguna. Fitur seperti tampilan perbandingan otomatis, pengelolaan daftar produk yang fleksibel, penyorotan perbedaan atribut, tabel atribut inti, hingga penentuan batas jumlah produk yang dapat dibandingkan berperan penting dalam meningkatkan kejelasan dan efisiensi proses pengambilan keputusan. Dengan memenuhi kebutuhan ini, pengalaman pengguna dalam membandingkan produk menjadi lebih cepat, intuitif, dan bebas dari kerumitan membuka banyak halaman atau mengolah informasi secara manual.
+
+\subsection{Kebutuhan Nonfungsional}
+Kebutuhan nonfungsional berfokus pada kualitas operasional yang harus dipenuhi agar sistem berjalan andal, aman, dan nyaman digunakan. Elemen-elemen ini tidak berkaitan dengan fungsi apa yang dilakukan sistem, tetapi lebih kepada bagaimana sistem memberikan pengalaman yang stabil. Pemenuhan aspek-aspek ini memastikan fitur perbandingan produk dapat digunakan secara konsisten dan mendukung proses pengambilan keputusan pengguna secara optimal. Berikut daftar kebutuhan nonfungsional yang harus dipenuhi oleh sistem:
+
+\begin{longtable}{| p{3cm} | p{3cm} | p{8cm} |}
+	\caption{Daftar Kebutuhan Nonfungsional}\label{tbl:kebutuhannonfungsional} \\
+	\hline
+	\textbf{Kode} & \textbf{Kebutuhan Nonfungsional} & \textbf{Deskripsi Singkat} \\
+	\hline
+	\endfirsthead
+	\caption{Daftar Kebutuhan Nonfungsional (lanjutan)} \\
+	\hline
+	\textbf{Kode} & \textbf{Kebutuhan Nonfungsional} & \textbf{Deskripsi Singkat} \\
+	\hline
+	\endhead
+	\hline \multicolumn{3}{r}{\textit{Bersambung ke halaman berikutnya}} \\
+	\endfoot
+	\hline
+	\endlastfoot
+	NF01 & Waktu respons & Tampilan perbandingan harus muncul dalam $\le$ 2 detik agar interaksi tetap lancar. \\
+	\hline
+	NF02 & Kemudahan Pengguna & Antarmuka harus intuitif, mudah dipahami, dan tidak memerlukan banyak langkah. \\
+	\hline
+	NF03 & Konsistensi & Desain fitur \textit{compare} mengikuti pola UI Shopee agar pengguna tidak perlu belajar ulang. \\
+	\hline
+	NF04 & Aksesibilitas & Ukuran teks, warna, dan kontras harus dapat diakses oleh berbagai tipe pengguna. \\
+	\hline
+	NF05 & Skalabilitas & Sistem mampu menampilkan perbandingan tanpa penurunan performa meskipun banyak pengguna mengaksesnya. \\
+	\hline
+	NF06 & Kompatibilitas & Fitur \textit{compare} harus berfungsi di berbagai ukuran layar (\textit{mobile}, \textit{tablet}). \\
+	\hline
+	NF07 & Keamanan & Data produk dan aktivitas pengguna yang terkait fitur \textit{compare} harus diproses secara aman, menggunakan enkripsi saat transmisi. \\
+\end{longtable}
+
+Jadi, pemenuhan kebutuhan nonfungsional ini bertujuan untuk memastikan sistem informasi pelanggan bekerja cepat, aman, dapat diandalkan, dan mudah digunakan. Dengan memenuhi kebutuhan ini, rumah sakit dapat memberikan layanan kesehatan yang lebih baik dan efisien bagi pasien dan tenaga medis.
+
+\subsection{\textit{Usability} \& \textit{UX Goal}}
+Sasaran pengguna pada penelitian ini berfokus pada kebutuhan untuk membantu pengguna membandingkan beberapa produk secara cepat, jelas, dan terstruktur, khususnya bagi pengguna yang sering merasa kewalahan oleh banyaknya pilihan dan variasi produk di \textit{e-commerce}. Oleh karena itu, \textit{usability goal} difokuskan pada \textbf{efisiensi}, yaitu memastikan fitur dapat mengurangi waktu dan upaya yang biasanya diperlukan pengguna untuk membuka banyak halaman produk, membaca detail satu per satu, dan melakukan perbandingan manual. Sementara itu, \textit{user experience goal} diarahkan pada \textit{\textbf{helpfulness}}, yaitu menghadirkan pengalaman yang terasa membantu dan memudahkan, di mana pengguna dapat melihat perbedaan produk secara langsung, memahami keunggulan tiap produk, serta membuat keputusan dengan lebih percaya diri.

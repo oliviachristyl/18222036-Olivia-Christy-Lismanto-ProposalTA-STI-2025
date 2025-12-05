@@ -1,0 +1,67 @@
+% ==========================================
+% BAB I PENDAHULUAN
+% ==========================================
+\chapter{PENDAHULUAN}
+\label{chap:pendahuluan}
+% --- Latar Belakang ---
+\section{Latar Belakang}
+Layanan belanja daring (e-commerce) telah menjadi bagian tak terpisahkan dari perilaku konsumen modern. Berbagai platform menyediakan beragam pilihan produk dan memfasilitasi proses pencarian hingga pemesanan dengan tingkat kemudahan yang tinggi, salah satunya adalah Shopee. Shopee tercatat sebagai platform e-commerce paling populer di Indonesia, dengan pangsa kunjungan pengguna terbesar di pasar domestik \parencite{businessofapps2023}.
+
+Dalam Journal of Theoretical and Applied Electronic Commerce Research, dalam konteks belanja daring, pengguna cenderung membandingkan berbagai produk sejenis sebelum melakukan pembelian untuk menemukan pilihan yang paling menguntungkan bagi mereka (Jodlbauer \& Riedl 2024) \parencite{akman2022}. Hal ini juga dialami oleh pengguna Shopee. Saat melakukan perbandingan, pengguna sering kali harus memeriksa produk secara manual satu per satu, yang membuat alur interaksi menjadi kurang efisien. Banyaknya toko daring yang menawarkan produk serupa dengan atribut yang bervariasi semakin memperumit proses pengambilan keputusan pengguna \parencite{cahayani2023}. Kondisi ini berdampak pada menurunnya efisiensi pencarian serta kemudahan pengguna dalam menyelesaikan proses belanja secara keseluruhan.
+
+Dalam era digital yang semakin kompetitif, pengalaman pengguna (user experience) menjadi salah satu faktor utama yang menentukan keberhasilan sebuah aplikasi e-commerce \parencite{hassenzahl2006}. Shopee, sebagai salah satu platform belanja daring terbesar di Asia Tenggara, terus berupaya meningkatkan kualitas interaksi pengguna untuk menjaga kenyamanan dan kemudahan dalam berbelanja, termasuk dalam proses pemilihan produk \parencite{ekasari2023}. Oleh karena itu, diperlukan solusi desain interaksi yang dapat membantu pengguna melakukan perbandingan produk secara lebih ringkas, efisien, dan intuitif.
+
+Kondisi tersebut menunjukkan bahwa perancangan fitur baru tidak dapat dilepaskan dari pemahaman mendalam terhadap kebutuhan, perilaku, serta kesulitan aktual yang dialami pengguna ketika menavigasi fitur pencarian dan perbandingan produk. Dalam hal ini, pendekatan User-Centered Design (UCD) memosisikan kebutuhan, tujuan, serta pengalaman pengguna sebagai dasar utama dalam membentuk arah perancangan sehingga setiap keputusan desain benar-benar bertumpu pada cara pengguna berpikir dan berinteraksi \parencite{ixdf2016}. Dengan demikian, dibutuhkan pendekatan desain yang berpusat pada pengalaman nyata pengguna, di mana masukan dan interaksi pengguna menjadi dasar dalam mendefinisikan kebutuhan, merancang solusi, dan mengevaluasi keefektifan desain dalam meningkatkan efisiensi pengguna. Pendekatan yang iteratif dan responsif terhadap umpan balik pengguna ini memungkinkan solusi yang dihasilkan benar-benar relevan, mudah digunakan, dan selaras dengan pola pikir pengguna dalam membuat keputusan yang sekaligus sejalan dengan prinsip-prinsip User-Centered Design (UCD) \parencite{preece2019}.
+% --- Rumusan Masalah ---
+\section{Rumusan Masalah}
+Berdasarkan latar belakang yang telah dijelaskan, proses perbandingan produk sejenis pada aplikasi Shopee masih memiliki sejumlah permasalahan dari sisi desain interaksi. Saat ini, pengguna harus melakukan pengecekan produk secara manual satu per satu untuk membandingkan berbagai atribut produk yang ada. Alur interaksi tersebut membuat proses pemilihan produk menjadi kurang efisien karena pengguna perlu berpindah halaman secara berulang. Banyaknya toko daring yang menawarkan produk serupa dengan atribut yang bervariasi turut menambah kompleksitas dan waktu yang dibutuhkan dalam proses perbandingan. Kondisi ini berdampak pada menurunnya efisiensi dan kemudahan pengguna dalam melakukan proses belanja.
+
+Oleh karena itu, penelitian ini difokuskan pada analisis dan perancangan solusi desain interaksi berupa fitur “\textit{Compare}” yang bertujuan untuk membantu pengguna melakukan perbandingan produk sejenis secara lebih ringkas, efisien, dan intuitif tanpa harus berpindah halaman. Fitur ini diharapkan dapat meningkatkan efisiensi dan pengalaman pengguna (\textit{user experience}) dalam memilih produk yang paling sesuai dengan kebutuhannya.
+
+Adapun rumusan masalah dalam penelitian ini adalah sebagai berikut:
+\begin{enumerate}
+	\item Apa saja permasalahan utama dalam alur interaksi pengguna saat melakukan perbandingan produk sejenis di aplikasi Shopee?
+	\item Apa saja \textit{usability goal} dan \textit{UX goal} yang perlu mendukung perancangan desain interaksi fitur “\textit{Compare}”?
+	\item Bagaimana penerapan fitur “\textit{Compare}” dapat meningkatkan aspek efisiensi dan \textit{helpfulness} dalam proses pemilihan produk di aplikasi Shopee?
+\end{enumerate}
+
+% --- Tujuan ---
+\section{Tujuan}
+Tujuan dari penelitian ini adalah untuk merancang solusi desain interaksi yang membantu pengguna dalam melakukan perbandingan produk sejenis di aplikasi Shopee secara lebih efisien, cepat, dan mudah dipahami. Penelitian ini difokuskan pada pengembangan desain interaksi fitur “\textit{Compare}”, yaitu fitur yang memungkinkan pengguna membandingkan beberapa produk dalam satu tampilan tanpa harus berpindah halaman. Melalui rancangan ini, diharapkan tercipta prototipe desain interaksi yang mampu meningkatkan efisiensi pengguna dalam memilih produk, sekaligus meningkatkan pengalaman berbelanja secara keseluruhan di platform Shopee. Adapun kriteria keberhasilan dari penelitian ini mencakup beberapa indikator capaian yang diharapkan dapat menunjukkan efektivitas rancangan yang dibuat. Pertama, nilai \textit{System Usability Scale (SUS)} diharapkan mencapai ≥ 70 sebagai penanda bahwa tingkat kegunaan sistem berada dalam kategori baik. Selain itu, \textit{time on task} perlu menunjukkan penurunan minimal 25–30\% dibandingkan proses perbandingan produk secara manual. Terakhir, keberhasilan juga diukur melalui persepsi pengguna, di mana mayoritas responden (≥ 80\%) diharapkan menyatakan bahwa fitur \textit{Compare} membantu dan mempersingkat waktu pengambilan keputusan.
+
+% --- Batasan Masalah ---
+\section{Batasan Masalah}
+Batasan yang diterapkan dalam pelaksanaan tugas akhir ini adalah sebagai berikut:
+
+\begin{enumerate}
+	\item Desain yang dikembangkan hanya mencakup aplikasi \textit{mobile} dan tidak mencakup platform lain.
+	\item Proses perancangan desain interaksi dibatasi hingga tahap pembuatan \textit{high-fidelity prototype} dan tidak mencakup implementasi kode maupun pembahasan aspek bisnis.
+\end{enumerate}
+
+% --- Metodologi Pengerjaan TA ---
+\section{Metodologi}
+Metodologi yang digunakan dalam pelaksanaan tugas akhir ini adalah \textit{User-Centered Design (UCD)}, sesuai dengan standar \textit{ISO 9241-210}, yang menekankan keterlibatan aktif pengguna dalam seluruh proses perancangan agar desain yang dihasilkan dapat benar-benar memenuhi kebutuhan dan preferensi mereka. Pendekatan ini bersifat iteratif, di mana hasil dari tiap tahap akan dievaluasi dan diperbaiki berdasarkan umpan balik pengguna. Tahapan metodologi \textit{UCD} yang diterapkan pada penelitian ini dijelaskan sebagai berikut:
+
+\begin{enumerate}
+	\item \textbf{Pemahaman Konteks Penggunaan (\textit{Understand context of use})}
+	
+	Tahap ini bertujuan untuk memperoleh pemahaman menyeluruh mengenai karakteristik pengguna aplikasi Shopee, tujuan, serta kebiasaan mereka dalam melakukan proses pencarian dan perbandingan produk sejenis sebelum melakukan pembelian. Pemahaman konteks ini mencakup bagaimana pengguna berinteraksi dengan halaman produk dan membandingkan produk-produk sejenis yang memiliki atribut berbeda. Proses ini dilakukan melalui penyebaran survei kepada pengguna aktif Shopee untuk mengidentifikasi perilaku berbelanja daring, preferensi saat memilih produk, serta hambatan yang mereka alami ketika harus berpindah halaman secara berulang untuk melakukan perbandingan pada produk-produk sejenis.
+	
+	Hasil dari tahap ini diharapkan dapat memberikan gambaran konkret mengenai kebutuhan dan ekspektasi pengguna terhadap fitur perbandingan produk yang lebih efisien, serta menjadi dasar dalam perancangan desain interaksi ``\textit{Compare}'' yang mempermudah proses pengambilan keputusan saat berbelanja di Shopee. Tahap ini juga mencakup penyusunan persona pengguna, \textit{user journey}, dan penetapan \textit{usability goals} serta \textit{user experience goals} yang ingin dicapai.
+	
+	\item \textbf{Identifikasi Kebutuhan Pengguna (\textit{Specify user requirements})}
+	
+	Berdasarkan hasil pengumpulan data pada tahap sebelumnya, dilakukan analisis untuk merumuskan kebutuhan pengguna baik secara fungsional maupun non-fungsional. Kebutuhan yang telah dirumuskan ini akan menjadi dasar dalam pengembangan rancangan desain interaksi. Lalu, dilakukan juga analisis pemilihan solusi berdasarkan tujuan dan kebutuhan yang telah teridentifikasi tersebut.
+	
+	\item \textbf{Perancangan Solusi Desain (\textit{Design Solutions})}
+	
+	Pada tahap ini, solusi desain dikembangkan berdasarkan hasil analisis kebutuhan pengguna. Proses perancangan dilakukan secara bertahap mulai dari pembuatan \textit{wireframe}, \textit{low-fidelity prototype}, hingga \textit{high-fidelity prototype} menggunakan perangkat lunak desain seperti \textit{Figma}.
+	
+	\item \textbf{Evaluasi dan Iterasi Desain (\textit{Evaluate against requirements})}
+	
+	Prototipe yang telah dibuat akan melalui tahap evaluasi \textit{usability testing} dengan melibatkan pengguna nyata. Evaluasi dilakukan untuk menilai sejauh mana desain memenuhi kebutuhan pengguna dan target \textit{usability} yang telah ditetapkan. Setiap kali diperoleh umpan balik dari hasil pengujian, akan dilakukan penyempurnaan desain melalui hasil evaluasi pada beberapa iterasi.
+\end{enumerate}
+
+Secara garis besar, pendekatan yang digunakan dalam penelitian ini berlandaskan \textit{User-Centered Design (UCD)}, yang menempatkan pengguna sebagai fokus utama dalam setiap tahap perancangan untuk memastikan solusi yang dihasilkan benar-benar sesuai dengan kebutuhan dan konteks pengguna. Dalam prosesnya, ditetapkan \textit{usability goals} sebagai tolok ukur fungsional yang berorientasi pada efisiensi dan kemudahan penggunaan sistem, serta \textit{UX goals} sebagai sasaran pengalaman yang menekankan pada kenyamanan dan persepsi positif pengguna selama berinteraksi dengan aplikasi. Setiap iterasi desain dapat disesuaikan berdasarkan hasil evaluasi dan umpan balik pengguna.
+
+Tahapan-tahapan tersebut akan menjadi panduan utama dalam proses pelaksanaan tugas akhir ini untuk menghasilkan desain interaksi aplikasi Shopee untuk fitur ``\textit{Compare}'' produk yang diharapkan dapat mendukung efisiensi pengalaman pengguna dalam membandingkan produk yang ingin dibeli pada aplikasi Shopee.

@@ -1,0 +1,1150 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{cms/global//global/global}
+    \entry{baymard2025}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7476a135f069bc62e82fa63060a215d2}{%
+           family={{Baymard Institute}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{7476a135f069bc62e82fa63060a215d2}
+      \strng{fullhash}{7476a135f069bc62e82fa63060a215d2}
+      \strng{bibnamehash}{7476a135f069bc62e82fa63060a215d2}
+      \strng{authorbibnamehash}{7476a135f069bc62e82fa63060a215d2}
+      \strng{authornamehash}{7476a135f069bc62e82fa63060a215d2}
+      \strng{authorfullhash}{7476a135f069bc62e82fa63060a215d2}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{title}{86 ‘Comparison Tool’ Design Examples}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://baymard.com/ecommerce-design-examples/39-comparison-tool
+      \endverb
+      \verb{url}
+      \verb https://baymard.com/ecommerce-design-examples/39-comparison-tool
+      \endverb
+    \endentry
+    \entry{bestbuy2025}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=62c5f28b03b5474444a105484e67c41f}{%
+           family={{Best Buy}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{62c5f28b03b5474444a105484e67c41f}
+      \strng{fullhash}{62c5f28b03b5474444a105484e67c41f}
+      \strng{bibnamehash}{62c5f28b03b5474444a105484e67c41f}
+      \strng{authorbibnamehash}{62c5f28b03b5474444a105484e67c41f}
+      \strng{authornamehash}{62c5f28b03b5474444a105484e67c41f}
+      \strng{authorfullhash}{62c5f28b03b5474444a105484e67c41f}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Compare Products – Electronics and Appliances}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.bestbuy.com
+      \endverb
+      \verb{url}
+      \verb https://www.bestbuy.com
+      \endverb
+    \endentry
+    \entry{brooke1996}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b62d85ebc73ca4213d6208b55bcefcc1}{%
+           family={Brooke},
+           familyi={B\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b62d85ebc73ca4213d6208b55bcefcc1}
+      \strng{fullhash}{b62d85ebc73ca4213d6208b55bcefcc1}
+      \strng{bibnamehash}{b62d85ebc73ca4213d6208b55bcefcc1}
+      \strng{authorbibnamehash}{b62d85ebc73ca4213d6208b55bcefcc1}
+      \strng{authornamehash}{b62d85ebc73ca4213d6208b55bcefcc1}
+      \strng{authorfullhash}{b62d85ebc73ca4213d6208b55bcefcc1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Usability Evaluation in Industry}
+      \field{title}{SUS: A Quick and Dirty Usability Scale}
+      \field{year}{1996}
+    \endentry
+    \entry{businessofapps2023}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2c72adaf6ea5ad7357400b66c2af6561}{%
+           family={{Business of Apps}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{2c72adaf6ea5ad7357400b66c2af6561}
+      \strng{fullhash}{2c72adaf6ea5ad7357400b66c2af6561}
+      \strng{bibnamehash}{2c72adaf6ea5ad7357400b66c2af6561}
+      \strng{authorbibnamehash}{2c72adaf6ea5ad7357400b66c2af6561}
+      \strng{authornamehash}{2c72adaf6ea5ad7357400b66c2af6561}
+      \strng{authorfullhash}{2c72adaf6ea5ad7357400b66c2af6561}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Shopee Revenue and Usage Statistics}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.businessofapps.com/data/shopee-statistics/
+      \endverb
+      \verb{url}
+      \verb https://www.businessofapps.com/data/shopee-statistics/
+      \endverb
+    \endentry
+    \entry{cahayani2023}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=8867ffc99ded570131c28eb2ffed46c2}{%
+           family={Cahayani},
+           familyi={C\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=afee52cb154ca4011e7d8c4c1686fbbd}{%
+           family={Riorini},
+           familyi={R\bibinitperiod},
+           given={S.\bibnamedelimi V.},
+           giveni={S\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c992f1ec6d65322f92ff084d4919c2ed}{%
+           family={Maythili},
+           familyi={M\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c8b312433ddf533486584ae127b89ce7}{%
+           family={Santoso},
+           familyi={S\bibinitperiod},
+           given={D.\bibnamedelimi V.},
+           giveni={D\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9a4e194303ab0519ddfc2cbfed4dd3ee}
+      \strng{fullhash}{ee7477a0aa5ed395fe533f02788eb75c}
+      \strng{bibnamehash}{ee7477a0aa5ed395fe533f02788eb75c}
+      \strng{authorbibnamehash}{ee7477a0aa5ed395fe533f02788eb75c}
+      \strng{authornamehash}{9a4e194303ab0519ddfc2cbfed4dd3ee}
+      \strng{authorfullhash}{ee7477a0aa5ed395fe533f02788eb75c}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Jurnal Ilmiah Manajemen Kesatuan}
+      \field{title}{Consequences of Online Shopping Attributes on E-Commerce Customers}
+      \field{year}{2023}
+      \verb{doi}
+      \verb 10.37641/jimkes.v13i1.3031
+      \endverb
+    \endentry
+    \entry{chammas2015}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=b868154a64603c313d9a0bfcc38ff238}{%
+           family={Chammas},
+           familyi={C\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=472ec4782c78f34d61c971334e293c1e}{%
+           family={Quaresma},
+           familyi={Q\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aea1c1f677da0a720df3d495b3eafc36}{%
+           family={Mont’Alvão},
+           familyi={M\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0cb46cd16b05006edb3a8be4854cf689}
+      \strng{fullhash}{0cb46cd16b05006edb3a8be4854cf689}
+      \strng{bibnamehash}{0cb46cd16b05006edb3a8be4854cf689}
+      \strng{authorbibnamehash}{0cb46cd16b05006edb3a8be4854cf689}
+      \strng{authornamehash}{0cb46cd16b05006edb3a8be4854cf689}
+      \strng{authorfullhash}{0cb46cd16b05006edb3a8be4854cf689}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Procedia Manufacturing}
+      \field{title}{A Closer Look on the User-Centered Design Process: A Case Study at a Software Company}
+      \field{volume}{3}
+      \field{year}{2015}
+      \field{pages}{5397\bibrangedash 5404}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1016/j.promfg.2015.07.639
+      \endverb
+    \endentry
+    \entry{cubeasia2024}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d74a05307ade026c5208717d672ca364}{%
+           family={{Cube Asia}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{d74a05307ade026c5208717d672ca364}
+      \strng{fullhash}{d74a05307ade026c5208717d672ca364}
+      \strng{bibnamehash}{d74a05307ade026c5208717d672ca364}
+      \strng{authorbibnamehash}{d74a05307ade026c5208717d672ca364}
+      \strng{authornamehash}{d74a05307ade026c5208717d672ca364}
+      \strng{authorfullhash}{d74a05307ade026c5208717d672ca364}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Shopee Market Insights – An In-depth Analysis, Growth, and Competition}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://cube.asia/read/shopee-market-insights-an-in-depth-market-analysis-growth-and-competition/
+      \endverb
+      \verb{url}
+      \verb https://cube.asia/read/shopee-market-insights-an-in-depth-market-analysis-growth-and-competition/
+      \endverb
+    \endentry
+    \entry{dong2023}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f374d6be8181acd345c04516d10bea90}{%
+           family={Dong},
+           familyi={D\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=659501e9fc80eed87ccbcafd39721ff3}{%
+           family={kolega},
+           familyi={k\bibinitperiod}}}%
+      }
+      \strng{namehash}{f4dc09dd325632f277dcb9ecf1099195}
+      \strng{fullhash}{f4dc09dd325632f277dcb9ecf1099195}
+      \strng{bibnamehash}{f4dc09dd325632f277dcb9ecf1099195}
+      \strng{authorbibnamehash}{f4dc09dd325632f277dcb9ecf1099195}
+      \strng{authornamehash}{f4dc09dd325632f277dcb9ecf1099195}
+      \strng{authorfullhash}{f4dc09dd325632f277dcb9ecf1099195}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Expert Systems with Applications}
+      \field{title}{Identification and evaluation of competitive products based on comparative information}
+      \field{year}{2023}
+    \endentry
+    \entry{ekasari2023}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=0a879f35047a72deb92f4c3e91be266a}{%
+           family={Ekasari},
+           familyi={E\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3e45c70c886ce37d9a700e30efc77d73}{%
+           family={Octavia},
+           familyi={O\bibinitperiod},
+           given={Y.\bibnamedelimi F.},
+           giveni={Y\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=65aeaadc2974d3761170cf184256549c}{%
+           family={Satato},
+           familyi={S\bibinitperiod},
+           given={Y.\bibnamedelimi R.},
+           giveni={Y\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=31b8085fbe3a76400d23c82572c24097}{%
+           family={Ratnawita},
+           familyi={R\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e359f887f7b6ec2bdcd9fae08c13c5fc}{%
+           family={Haes},
+           familyi={H\bibinitperiod},
+           given={P.\bibnamedelimi E.},
+           giveni={P\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9873a6cd396df191b1df89b7884c66f9}
+      \strng{fullhash}{71270eb64ea213176b7cd1e44d41a538}
+      \strng{bibnamehash}{71270eb64ea213176b7cd1e44d41a538}
+      \strng{authorbibnamehash}{71270eb64ea213176b7cd1e44d41a538}
+      \strng{authornamehash}{9873a6cd396df191b1df89b7884c66f9}
+      \strng{authorfullhash}{71270eb64ea213176b7cd1e44d41a538}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{JEMSI}
+      \field{title}{The Impact Analysis of E-Commerce Usage on Behavior Changes of Shopee Customers in Indonesia}
+      \field{year}{2023}
+      \verb{doi}
+      \verb 10.35870/jemsi.v9i5.1476
+      \endverb
+    \endentry
+    \entry{elavarasan2025}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a6c86036f0d53f465b08bd9d6b2d3212}{%
+           family={Elavarasan},
+           familyi={E\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7843ba4823cad25f3af1d77051b6f822}{%
+           family={Priya},
+           familyi={P\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f0551841da071176953fb682fbfee643}
+      \strng{fullhash}{f0551841da071176953fb682fbfee643}
+      \strng{bibnamehash}{f0551841da071176953fb682fbfee643}
+      \strng{authorbibnamehash}{f0551841da071176953fb682fbfee643}
+      \strng{authornamehash}{f0551841da071176953fb682fbfee643}
+      \strng{authorfullhash}{f0551841da071176953fb682fbfee643}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{International Journal of Scientific Engineering and Technology}
+      \field{number}{5}
+      \field{title}{E-Commerce Website Product Compare}
+      \field{volume}{13}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.ijset.in/wp-content/uploads/IJSET_V13_issue5_593.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.ijset.in/wp-content/uploads/IJSET_V13_issue5_593.pdf
+      \endverb
+    \endentry
+    \entry{fatmawati2023}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=e1fc41c570d43fe765883e43dfdf546b}{%
+           family={Fatmawati},
+           familyi={F\bibinitperiod},
+           given={I.},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b8ac0377216091a4cf7764fa97c3269d}{%
+           family={Fathin},
+           familyi={F\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=54d32b51e8a82b2ffc82f59a73b259eb}{%
+           family={Jaroenwanit},
+           familyi={J\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{edfa522da66301f3e4dc673bff7505ad}
+      \strng{fullhash}{edfa522da66301f3e4dc673bff7505ad}
+      \strng{bibnamehash}{edfa522da66301f3e4dc673bff7505ad}
+      \strng{authorbibnamehash}{edfa522da66301f3e4dc673bff7505ad}
+      \strng{authornamehash}{edfa522da66301f3e4dc673bff7505ad}
+      \strng{authorfullhash}{edfa522da66301f3e4dc673bff7505ad}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{BISMA}
+      \field{number}{2}
+      \field{title}{Understanding How Customers Shape Purchase Decisions in the E-Commerce Marketplace}
+      \field{volume}{15}
+      \field{year}{2023}
+      \field{pages}{229\bibrangedash 254}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.26740/bisma.v15n2.p229-254
+      \endverb
+    \endentry
+    \entry{akman2022}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=932a341ac12c57e94987b02637072836}{%
+           family={Gürtner},
+           familyi={G\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3f7b61794df8e536d0414739c8f0b56d}{%
+           family={Reutner},
+           familyi={R\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c6010c8dca007e91c8cf43ff658579c2}
+      \strng{fullhash}{c6010c8dca007e91c8cf43ff658579c2}
+      \strng{bibnamehash}{c6010c8dca007e91c8cf43ff658579c2}
+      \strng{authorbibnamehash}{c6010c8dca007e91c8cf43ff658579c2}
+      \strng{authornamehash}{c6010c8dca007e91c8cf43ff658579c2}
+      \strng{authorfullhash}{c6010c8dca007e91c8cf43ff658579c2}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Journal of Behavioral Decision Making}
+      \field{title}{Same same, but different: consumers' decision–making under different information contexts}
+      \field{year}{2025}
+    \endentry
+    \entry{hassenzahl2006}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=5c817b3a8cc1c715362e88372580762e}{%
+           family={Hassenzahl},
+           familyi={H\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6d39a8c7ce5ca7a4171b8a89c37c5b65}{%
+           family={Tractinsky},
+           familyi={T\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{da9d9ba47edd804b5301a35cb79d0a35}
+      \strng{fullhash}{da9d9ba47edd804b5301a35cb79d0a35}
+      \strng{bibnamehash}{da9d9ba47edd804b5301a35cb79d0a35}
+      \strng{authorbibnamehash}{da9d9ba47edd804b5301a35cb79d0a35}
+      \strng{authornamehash}{da9d9ba47edd804b5301a35cb79d0a35}
+      \strng{authorfullhash}{da9d9ba47edd804b5301a35cb79d0a35}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Behaviour \& Information Technology}
+      \field{number}{2}
+      \field{title}{User Experience – A Research Agenda}
+      \field{volume}{25}
+      \field{year}{2006}
+      \field{pages}{91\bibrangedash 97}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1080/01449290500330331
+      \endverb
+    \endentry
+    \entry{hutabarat2024}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f04dd98513ec568cfa490f98a739a9f5}{%
+           family={Hutabarat},
+           familyi={H\bibinitperiod},
+           given={M.\bibnamedelimi D.},
+           giveni={M\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f01ae7c5148a07fe5230609ee6fe6153}{%
+           family={Sudaryana},
+           familyi={S\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{58fc1897e80c12458b069d0656fa2bec}
+      \strng{fullhash}{58fc1897e80c12458b069d0656fa2bec}
+      \strng{bibnamehash}{58fc1897e80c12458b069d0656fa2bec}
+      \strng{authorbibnamehash}{58fc1897e80c12458b069d0656fa2bec}
+      \strng{authornamehash}{58fc1897e80c12458b069d0656fa2bec}
+      \strng{authorfullhash}{58fc1897e80c12458b069d0656fa2bec}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Jurnal Pengembangan Teknologi Informasi dan Sains (JPTIS)}
+      \field{number}{2}
+      \field{title}{User-Centered Design pada UI/UX Prototyping Aplikasi E-Commerce}
+      \field{volume}{3}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://jurnal.itbsemarang.ac.id/index.php/JPTIS/article/view/2781
+      \endverb
+      \verb{url}
+      \verb https://jurnal.itbsemarang.ac.id/index.php/JPTIS/article/view/2781
+      \endverb
+    \endentry
+    \entry{ikea2025}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=65d6b2613559085ad3f5303cc65df6ad}{%
+           family={{IKEA}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{65d6b2613559085ad3f5303cc65df6ad}
+      \strng{fullhash}{65d6b2613559085ad3f5303cc65df6ad}
+      \strng{bibnamehash}{65d6b2613559085ad3f5303cc65df6ad}
+      \strng{authorbibnamehash}{65d6b2613559085ad3f5303cc65df6ad}
+      \strng{authornamehash}{65d6b2613559085ad3f5303cc65df6ad}
+      \strng{authorfullhash}{65d6b2613559085ad3f5303cc65df6ad}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{IKEA Kreativ: Virtual Product Comparison and Design Tool}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.ikea.com
+      \endverb
+      \verb{url}
+      \verb https://www.ikea.com
+      \endverb
+    \endentry
+    \entry{ixdf2016}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=97d4432f44661e13a3e161ac1625f0a4}{%
+           family={{Interaction Design Foundation (IxDF)}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{97d4432f44661e13a3e161ac1625f0a4}
+      \strng{fullhash}{97d4432f44661e13a3e161ac1625f0a4}
+      \strng{bibnamehash}{97d4432f44661e13a3e161ac1625f0a4}
+      \strng{authorbibnamehash}{97d4432f44661e13a3e161ac1625f0a4}
+      \strng{authornamehash}{97d4432f44661e13a3e161ac1625f0a4}
+      \strng{authorfullhash}{97d4432f44661e13a3e161ac1625f0a4}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{What is User Centered Design (UCD)?}
+      \field{year}{2016}
+      \verb{urlraw}
+      \verb https://www.interaction-design.org/literature/topics/user-centered-design
+      \endverb
+      \verb{url}
+      \verb https://www.interaction-design.org/literature/topics/user-centered-design
+      \endverb
+    \endentry
+    \entry{jain2021}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c18b060aad89086b4440e0950c7e1054}{%
+           family={Jain},
+           familyi={J\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=83ea29fb12989f6711886881ed218c62}{%
+           family={Malviya},
+           familyi={M\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d2c26e650dd1c2b557b1f59c9ce2ccac}{%
+           family={Arya},
+           familyi={A\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3ebc5f3c68c27a0b0318bc22a1bd1d5b}
+      \strng{fullhash}{3ebc5f3c68c27a0b0318bc22a1bd1d5b}
+      \strng{bibnamehash}{3ebc5f3c68c27a0b0318bc22a1bd1d5b}
+      \strng{authorbibnamehash}{3ebc5f3c68c27a0b0318bc22a1bd1d5b}
+      \strng{authornamehash}{3ebc5f3c68c27a0b0318bc22a1bd1d5b}
+      \strng{authorfullhash}{3ebc5f3c68c27a0b0318bc22a1bd1d5b}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Journal of Contemporary Issues in Business and Government}
+      \field{number}{3}
+      \field{title}{An Overview of Electronic Commerce (e-Commerce)}
+      \field{volume}{27}
+      \field{year}{2021}
+      \field{pages}{665\bibrangedash 670}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.47750/cibg.2021.27.03.090
+      \endverb
+    \endentry
+    \entry{jef2020}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7106d36564aefb0c573bf0f11b9c8675}{%
+           family={{Journal of Engineering Faculty}},
+           familyi={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{7106d36564aefb0c573bf0f11b9c8675}
+      \strng{fullhash}{7106d36564aefb0c573bf0f11b9c8675}
+      \strng{bibnamehash}{7106d36564aefb0c573bf0f11b9c8675}
+      \strng{authorbibnamehash}{7106d36564aefb0c573bf0f11b9c8675}
+      \strng{authornamehash}{7106d36564aefb0c573bf0f11b9c8675}
+      \strng{authorfullhash}{7106d36564aefb0c573bf0f11b9c8675}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Journal of Engineering Faculty}
+      \field{number}{3}
+      \field{title}{Evaluation of Usability Metrics in Web-Based Applications}
+      \field{volume}{12}
+      \field{year}{2020}
+      \field{pages}{45\bibrangedash 56}
+      \range{pages}{12}
+    \endentry
+    \entry{kimutai2024}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=1cd19beb90ccde3505d65af9f9f459d8}{%
+           family={Kimutai},
+           familyi={K\bibinitperiod},
+           given={Gibson},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6e868478e9b1c0a29663125b8e299b35}{%
+           family={Förster},
+           familyi={F\bibinitperiod},
+           given={Aga},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b39fc7236adad1c6a0a02e5e1d90fde4}
+      \strng{fullhash}{b39fc7236adad1c6a0a02e5e1d90fde4}
+      \strng{bibnamehash}{b39fc7236adad1c6a0a02e5e1d90fde4}
+      \strng{authorbibnamehash}{b39fc7236adad1c6a0a02e5e1d90fde4}
+      \strng{authornamehash}{b39fc7236adad1c6a0a02e5e1d90fde4}
+      \strng{authorfullhash}{b39fc7236adad1c6a0a02e5e1d90fde4}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Interaction Design Research}
+      \field{title}{User-Centered Design and Interaction Design Perspectives}
+      \field{year}{2024}
+    \endentry
+    \entry{mirabal2023}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a36530866a040e0ba7e90efd19754b4c}{%
+           family={Mirabal},
+           familyi={M\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a36530866a040e0ba7e90efd19754b4c}
+      \strng{fullhash}{a36530866a040e0ba7e90efd19754b4c}
+      \strng{bibnamehash}{a36530866a040e0ba7e90efd19754b4c}
+      \strng{authorbibnamehash}{a36530866a040e0ba7e90efd19754b4c}
+      \strng{authornamehash}{a36530866a040e0ba7e90efd19754b4c}
+      \strng{authorfullhash}{a36530866a040e0ba7e90efd19754b4c}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Journal of User Experience Research}
+      \field{title}{Measuring Efficiency in Usability Testing: The Role of Time on Task}
+      \field{year}{2023}
+    \endentry
+    \entry{gurtner2025}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a583a1b3a8369be02e517865a73d847c}{%
+           family={Muley},
+           familyi={M\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a381524eaf40a39d93fdc0766c00b6cd}{%
+           family={Kosarkar},
+           familyi={K\bibinitperiod},
+           given={U.},
+           giveni={U\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3ded8467260089664a03d2e10a2003b5}
+      \strng{fullhash}{3ded8467260089664a03d2e10a2003b5}
+      \strng{bibnamehash}{3ded8467260089664a03d2e10a2003b5}
+      \strng{authorbibnamehash}{3ded8467260089664a03d2e10a2003b5}
+      \strng{authornamehash}{3ded8467260089664a03d2e10a2003b5}
+      \strng{authorfullhash}{3ded8467260089664a03d2e10a2003b5}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{IJTSRD (International Journal of Trend in Scientific Research and Development)}
+      \field{title}{Enhancing Consumer Decision Making through an Automated Price Comparison System}
+      \field{year}{2025}
+    \endentry
+    \entry{nngroup2012}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2a8d7d50a7a2572cad7475ca3f3918fc}{%
+           family={{Nielsen Norman Group}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{2a8d7d50a7a2572cad7475ca3f3918fc}
+      \strng{fullhash}{2a8d7d50a7a2572cad7475ca3f3918fc}
+      \strng{bibnamehash}{2a8d7d50a7a2572cad7475ca3f3918fc}
+      \strng{authorbibnamehash}{2a8d7d50a7a2572cad7475ca3f3918fc}
+      \strng{authornamehash}{2a8d7d50a7a2572cad7475ca3f3918fc}
+      \strng{authorfullhash}{2a8d7d50a7a2572cad7475ca3f3918fc}
+      \field{extraname}{1}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Usability 101: Introduction to Usability}
+      \field{year}{2012}
+      \verb{urlraw}
+      \verb https://www.nngroup.com/articles/usability-101/
+      \endverb
+      \verb{url}
+      \verb https://www.nngroup.com/articles/usability-101/
+      \endverb
+    \endentry
+    \entry{nngroup2025}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2a8d7d50a7a2572cad7475ca3f3918fc}{%
+           family={{Nielsen Norman Group}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{2a8d7d50a7a2572cad7475ca3f3918fc}
+      \strng{fullhash}{2a8d7d50a7a2572cad7475ca3f3918fc}
+      \strng{bibnamehash}{2a8d7d50a7a2572cad7475ca3f3918fc}
+      \strng{authorbibnamehash}{2a8d7d50a7a2572cad7475ca3f3918fc}
+      \strng{authornamehash}{2a8d7d50a7a2572cad7475ca3f3918fc}
+      \strng{authorfullhash}{2a8d7d50a7a2572cad7475ca3f3918fc}
+      \field{extraname}{2}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Usability and UX Guidelines for 2025}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.nngroup.com/articles/ux-guidelines-2025/
+      \endverb
+      \verb{url}
+      \verb https://www.nngroup.com/articles/ux-guidelines-2025/
+      \endverb
+    \endentry
+    \entry{preece2019}{book}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=67b075a8111697a7c382b704163dc96e}{%
+           family={Preece},
+           familyi={P\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a73ba99408788a6f185f297c3dce4ef6}{%
+           family={Rogers},
+           familyi={R\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8c43d6df3fcee5479684996b2a2f00f7}{%
+           family={Sharp},
+           familyi={S\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {John Wiley \& Sons}%
+      }
+      \strng{namehash}{baadd4ca5b23adab77b142ca254bfeae}
+      \strng{fullhash}{baadd4ca5b23adab77b142ca254bfeae}
+      \strng{bibnamehash}{baadd4ca5b23adab77b142ca254bfeae}
+      \strng{authorbibnamehash}{baadd4ca5b23adab77b142ca254bfeae}
+      \strng{authornamehash}{baadd4ca5b23adab77b142ca254bfeae}
+      \strng{authorfullhash}{baadd4ca5b23adab77b142ca254bfeae}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{5th}
+      \field{title}{Interaction Design: Beyond Human-Computer Interaction}
+      \field{year}{2019}
+    \endentry
+    \entry{robbins2016}{book}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ff957ea3c7a4b454ba0a3f64807459c0}{%
+           family={Robbins},
+           familyi={R\bibinitperiod},
+           given={S.\bibnamedelimi P.},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=57c16952c65c615c6e0e8e118f441dcc}{%
+           family={Coulter},
+           familyi={C\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Pearson Education}%
+      }
+      \strng{namehash}{673d563f9deffbd9f9ef1e5f89115e98}
+      \strng{fullhash}{673d563f9deffbd9f9ef1e5f89115e98}
+      \strng{bibnamehash}{673d563f9deffbd9f9ef1e5f89115e98}
+      \strng{authorbibnamehash}{673d563f9deffbd9f9ef1e5f89115e98}
+      \strng{authornamehash}{673d563f9deffbd9f9ef1e5f89115e98}
+      \strng{authorfullhash}{673d563f9deffbd9f9ef1e5f89115e98}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{13th}
+      \field{title}{Management}
+      \field{year}{2016}
+    \endentry
+    \entry{rubin2008}{book}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=3a26bf533ede783c868fd48a4c1a194b}{%
+           family={Rubin},
+           familyi={R\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c75c95524a984f270b8b3f5b7e773ba6}{%
+           family={Chisnell},
+           familyi={C\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {John Wiley & Sons}%
+      }
+      \strng{namehash}{ac7fa01bbc0f34fbea456d3c70f4c5a8}
+      \strng{fullhash}{ac7fa01bbc0f34fbea456d3c70f4c5a8}
+      \strng{bibnamehash}{ac7fa01bbc0f34fbea456d3c70f4c5a8}
+      \strng{authorbibnamehash}{ac7fa01bbc0f34fbea456d3c70f4c5a8}
+      \strng{authornamehash}{ac7fa01bbc0f34fbea456d3c70f4c5a8}
+      \strng{authorfullhash}{ac7fa01bbc0f34fbea456d3c70f4c5a8}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{2nd}
+      \field{title}{Handbook of Usability Testing: How to Plan, Design, and Conduct Effective Tests}
+      \field{year}{2008}
+    \endentry
+    \entry{similarweb2025a}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=33d1433f3eaa8a8a7150b519eda270a2}{%
+           family={{SimilarWeb}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{33d1433f3eaa8a8a7150b519eda270a2}
+      \strng{fullhash}{33d1433f3eaa8a8a7150b519eda270a2}
+      \strng{bibnamehash}{33d1433f3eaa8a8a7150b519eda270a2}
+      \strng{authorbibnamehash}{33d1433f3eaa8a8a7150b519eda270a2}
+      \strng{authornamehash}{33d1433f3eaa8a8a7150b519eda270a2}
+      \strng{authorfullhash}{33d1433f3eaa8a8a7150b519eda270a2}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Shopee.co.id Traffic Analytics, Ranking \& Audience}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.similarweb.com/website/shopee.co.id/
+      \endverb
+      \verb{url}
+      \verb https://www.similarweb.com/website/shopee.co.id/
+      \endverb
+    \endentry
+    \entry{teo2025}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7c722f0a42dcf0efe45c39926a5fc2d4}{%
+           family={Teo},
+           familyi={T\bibinitperiod},
+           given={Y.\bibnamedelimi S.},
+           giveni={Y\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7c722f0a42dcf0efe45c39926a5fc2d4}
+      \strng{fullhash}{7c722f0a42dcf0efe45c39926a5fc2d4}
+      \strng{bibnamehash}{7c722f0a42dcf0efe45c39926a5fc2d4}
+      \strng{authorbibnamehash}{7c722f0a42dcf0efe45c39926a5fc2d4}
+      \strng{authornamehash}{7c722f0a42dcf0efe45c39926a5fc2d4}
+      \strng{authorfullhash}{7c722f0a42dcf0efe45c39926a5fc2d4}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{What is Interaction Design?}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.interaction-design.org/literature/article/what-is-interaction-design
+      \endverb
+      \verb{url}
+      \verb https://www.interaction-design.org/literature/article/what-is-interaction-design
+      \endverb
+    \endentry
+    \entry{usersense2025}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=dd70d4e9faf25535d631217064b0aff0}{%
+           family={{UserSense}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{dd70d4e9faf25535d631217064b0aff0}
+      \strng{fullhash}{dd70d4e9faf25535d631217064b0aff0}
+      \strng{bibnamehash}{dd70d4e9faf25535d631217064b0aff0}
+      \strng{authorbibnamehash}{dd70d4e9faf25535d631217064b0aff0}
+      \strng{authornamehash}{dd70d4e9faf25535d631217064b0aff0}
+      \strng{authorfullhash}{dd70d4e9faf25535d631217064b0aff0}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Understanding User Experience in Modern Applications}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.usersense.com/ux-insights
+      \endverb
+      \verb{url}
+      \verb https://www.usersense.com/ux-insights
+      \endverb
+    \endentry
+    \entry{vondrea2023}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=de0b9762bc799a67b0356d9ed8859b5e}{%
+           family={Vondrea},
+           familyi={V\bibinitperiod},
+           given={L.\bibnamedelimi A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=42b33c1e08c98e3fa9fd48928e7f8d68}{%
+           family={Ferdianto},
+           familyi={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{baf4af4d95e9a9aee6f420a8902338a9}
+      \strng{fullhash}{baf4af4d95e9a9aee6f420a8902338a9}
+      \strng{bibnamehash}{baf4af4d95e9a9aee6f420a8902338a9}
+      \strng{authorbibnamehash}{baf4af4d95e9a9aee6f420a8902338a9}
+      \strng{authornamehash}{baf4af4d95e9a9aee6f420a8902338a9}
+      \strng{authorfullhash}{baf4af4d95e9a9aee6f420a8902338a9}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{School of Information Systems BINUS}
+      \field{title}{Kerangka Kerja dalam User Experience Design}
+      \field{year}{2023}
+    \endentry
+    \entry{wahdiniawati2024}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=218675962e1240e200ad77a329620db0}{%
+           family={Wahdiniawati},
+           familyi={W\bibinitperiod},
+           given={S.\bibnamedelimi A.},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e018b3f3792fe2e78e220d07b869191a}{%
+           family={Apriani},
+           familyi={A\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6acbfff8ec41efa9b727eaa335ef435a}{%
+           family={Orlando},
+           familyi={O\bibinitperiod},
+           given={A.\bibnamedelimi A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0d1df235db02d3041a3313068ac53cde}
+      \strng{fullhash}{0d1df235db02d3041a3313068ac53cde}
+      \strng{bibnamehash}{0d1df235db02d3041a3313068ac53cde}
+      \strng{authorbibnamehash}{0d1df235db02d3041a3313068ac53cde}
+      \strng{authornamehash}{0d1df235db02d3041a3313068ac53cde}
+      \strng{authorfullhash}{0d1df235db02d3041a3313068ac53cde}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{DIJEFA}
+      \field{number}{5}
+      \field{title}{Digital Transformation and E-Commerce Growth}
+      \field{volume}{5}
+      \field{year}{2024}
+      \field{pages}{3438}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.38035/dijefa.v5i5.3438
+      \endverb
+    \endentry
+    \entry{wicaksono2023}{book}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fd4cbbfcdeacd6e5e0e19d9f6a9c68cc}{%
+           family={Wicaksono},
+           familyi={W\bibinitperiod},
+           given={Soetam\bibnamedelima Rizky},
+           giveni={S\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Malang}%
+      }
+      \list{publisher}{1}{%
+        {Seribu Bintang}%
+      }
+      \strng{namehash}{fd4cbbfcdeacd6e5e0e19d9f6a9c68cc}
+      \strng{fullhash}{fd4cbbfcdeacd6e5e0e19d9f6a9c68cc}
+      \strng{bibnamehash}{fd4cbbfcdeacd6e5e0e19d9f6a9c68cc}
+      \strng{authorbibnamehash}{fd4cbbfcdeacd6e5e0e19d9f6a9c68cc}
+      \strng{authornamehash}{fd4cbbfcdeacd6e5e0e19d9f6a9c68cc}
+      \strng{authorfullhash}{fd4cbbfcdeacd6e5e0e19d9f6a9c68cc}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Usability Testing}
+      \field{year}{2023}
+    \endentry
+    \entry{widiantoro2024}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a79aacb0729c0a1419b9b331980fc308}{%
+           family={Widiantoro},
+           familyi={W\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7c223b8f26a81389663711409c4d1ede}{%
+           family={Harnadi},
+           familyi={H\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6f8a027403ecf2b577e8579df6888ce7}
+      \strng{fullhash}{6f8a027403ecf2b577e8579df6888ce7}
+      \strng{bibnamehash}{6f8a027403ecf2b577e8579df6888ce7}
+      \strng{authorbibnamehash}{6f8a027403ecf2b577e8579df6888ce7}
+      \strng{authornamehash}{6f8a027403ecf2b577e8579df6888ce7}
+      \strng{authorfullhash}{6f8a027403ecf2b577e8579df6888ce7}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Sisforma}
+      \field{number}{1}
+      \field{title}{Implementation of the UCD Method for MSME E-Commerce}
+      \field{volume}{11}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://journal.unika.ac.id/index.php/sisforma/article/view/10842
+      \endverb
+      \verb{url}
+      \verb https://journal.unika.ac.id/index.php/sisforma/article/view/10842
+      \endverb
+    \endentry
+    \entry{zulkarnain2023}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8bb9c0080331eb725c7ee52988d3afad}{%
+           family={Zulkarnain},
+           familyi={Z\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8bb9c0080331eb725c7ee52988d3afad}
+      \strng{fullhash}{8bb9c0080331eb725c7ee52988d3afad}
+      \strng{bibnamehash}{8bb9c0080331eb725c7ee52988d3afad}
+      \strng{authorbibnamehash}{8bb9c0080331eb725c7ee52988d3afad}
+      \strng{authornamehash}{8bb9c0080331eb725c7ee52988d3afad}
+      \strng{authorfullhash}{8bb9c0080331eb725c7ee52988d3afad}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{journaltitle}{Startupreneur Bisnis Digital (SABDA)}
+      \field{number}{1}
+      \field{title}{Use of E-Commerce in the World of Business}
+      \field{volume}{2}
+      \field{year}{2023}
+      \field{pages}{51\bibrangedash 60}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.34306/sabda.v2i1.273
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

@@ -1,0 +1,154 @@
+\babel@toc {indonesian}{}\relax 
+\contentsline {chapter}{DAFTAR GAMBAR}{iv}{figure.caption.1}%
+\contentsline {chapter}{DAFTAR TABEL}{1}{figure.caption.1}%
+\contentsline {chapter}{\numberline {I}PENDAHULUAN}{2}{chapter.1}%
+\contentsline {section}{\numberline {I.1}Latar Belakang}{2}{section.1.1}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {I.2}Rumusan Masalah}{3}{section.1.2}%
+\contentsline {section}{\numberline {I.3}Tujuan}{4}{section.1.3}%
+\contentsline {section}{\numberline {I.4}Batasan Masalah}{4}{section.1.4}%
+\contentsline {section}{\numberline {I.5}Metodologi}{4}{section.1.5}%
+\contentsline {chapter}{\numberline {II}STUDI LITERATUR}{7}{chapter.2}%
+\contentsline {section}{\numberline {II.1}\textit {E-Commerce}}{7}{section.2.1}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {II.2}Shopee}{8}{section.2.2}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {II.3}Fitur \textit {Compare} pada \textit {E-Commerce}}{10}{section.2.3}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {II.4}Desain Interaksi}{11}{section.2.4}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {II.5}Efisiensi}{11}{section.2.5}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {II.6}\textit {User Experience} (UX) \& \textit {Usability Goals}}{12}{section.2.6}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {II.7}Pendekatan \textit {Design Process} dan \textit {User Centered Design} (UCD)}{15}{section.2.7}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {II.8}\textit {Usability Testing}}{19}{section.2.8}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {II.9}Penelitian Terkait}{22}{section.2.9}%
+\contentsline {subsection}{\numberline {II.9.1}Christofer Veronica, Hasniati, \& Izmy Alwiah Musdar. 2022. Implementasi Pendekatan \textit {User Centered Design} Pada Perancangan UI/UX \textit {Website Worker’s}}{22}{subsection.2.9.1}%
+\contentsline {subsection}{\numberline {II.9.2}Shania, M., \& Tranggono, T. 2024. Analisis \textit {Usability} Pada Aplikasi Shopee Menggunakan Metode \textit {System Usability Scale} (SUS)}{23}{subsection.2.9.2}%
+\contentsline {subsection}{\numberline {II.9.3}Matilde Martínez Casanovas. 2025. \textit {Exploring Design Thinking Methodologies: A Comprehensive Analysis of the Literature, Outstanding Practices, and Their Linkage to Sustainable Development Goals}}{25}{subsection.2.9.3}%
+\contentsline {subsection}{\numberline {II.9.4}\textit {Nielsen Norman Group}. 2024. \textit {Comparison Tables for Products, Services, and Features}}{26}{subsection.2.9.4}%
+\contentsline {subsection}{\numberline {II.9.5}Ghandour dkk. 2024. Multimodal Presentation of E-commerce Product Reviews}{27}{subsection.2.9.5}%
+\contentsline {subsection}{\numberline {II.9.6}Zhou \& Wu. 2020.\textit { Product Comparison Systems in E-commerce: A Study of User Decision-Making}}{28}{subsection.2.9.6}%
+\contentsline {subsection}{\numberline {II.9.7}\textit {International Journal of the Analytic Hierarchy Process} (IJAHP). 2022. Studi AHP untuk Prioritasi di \textit {E-commerce}}{28}{subsection.2.9.7}%
+\contentsline {subsection}{\numberline {II.9.8}\textit {MDPI Sustainability}. 2024. Studi AHP dalam Pengelolaan dan Prioritas Faktor\textit { E-commerce}}{29}{subsection.2.9.8}%
+\contentsline {chapter}{\numberline {III}ANALISIS MASALAH}{31}{chapter.3}%
+\contentsline {section}{\numberline {III.1}Perencanaan Awal}{31}{section.3.1}%
+\contentsline {subsection}{\numberline {III.1.1}Cakupan Kajian}{31}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {III.1.2}Rencana User atau Data Gathering}{33}{subsection.3.1.2}%
+\contentsline {section}{\numberline {III.2}Pemahaman Konteks Penggunaan (\textit {Understand context of use})}{34}{section.3.2}%
+\contentsline {subsection}{\numberline {III.2.1}Analisis Kondisi Saat Ini}{34}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {III.2.2}Identifikasi Karakteristik Pengguna}{35}{subsection.3.2.2}%
+\contentsline {subsubsection}{\numberline {III.2.2.1}User Persona}{35}{subsubsection.3.2.2.1}%
+\contentsline {subsubsection}{\numberline {III.2.2.2}User Journey}{36}{subsubsection.3.2.2.2}%
+\contentsline {subsection}{\numberline {III.2.3}Identifikasi Masalah Pengguna}{36}{subsection.3.2.3}%
+\contentsline {section}{\numberline {III.3}Identifikasi Kebutuhan Pengguna (\textit {Specify user requirements})}{37}{section.3.3}%
+\contentsline {subsection}{\numberline {III.3.1}Kebutuhan Fungsional}{38}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {III.3.2}Kebutuhan Nonfungsional}{39}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {III.3.3}\textit {Usability} \& \textit {UX Goal}}{40}{subsection.3.3.3}%
+\contentsline {chapter}{\numberline {IV}DESAIN KONSEP SOLUSI}{41}{chapter.4}%
+\contentsline {section}{\numberline {IV.1}Perancangan Solusi Desain (\textit {Design Solutions})}{41}{section.4.1}%
+\contentsline {subsection}{\numberline {IV.1.1}Proses Penentuan Solusi}{41}{subsection.4.1.1}%
+\contentsline {subsubsection}{\numberline {IV.1.1.1}Alternatif Solusi}{43}{subsubsection.4.1.1.1}%
+\contentsline {subsubsection}{\numberline {IV.1.1.2}Analisis Pemilihan Solusi}{45}{subsubsection.4.1.1.2}%
+\contentsline {subsection}{\numberline {IV.1.2}Gambaran Alur Kerja Konsep Solusi}{47}{subsection.4.1.2}%
+\contentsline {subsection}{\numberline {IV.1.3}Perbandingan Desain Konsep Solusi dan Sistem Saat Ini}{48}{subsection.4.1.3}%
+\contentsline {section}{\numberline {IV.2}Rencana Evaluasi (\textit {Evaluate Against Requirements})}{49}{section.4.2}%
+\contentsline {chapter}{\numberline {V}RENCANA SELANJUTNYA}{51}{chapter.5}%
+\contentsline {section}{\numberline {V.1}Rencana Implementasi}{51}{section.5.1}%
+\contentsline {subsection}{\numberline {V.1.1}Langkah-langkah Implementasi}{51}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {V.1.2}\textit {Timeline} Pengerjaan}{52}{subsection.5.1.2}%
+\contentsline {section}{\numberline {V.2}Analisis Risiko}{53}{section.5.2}%

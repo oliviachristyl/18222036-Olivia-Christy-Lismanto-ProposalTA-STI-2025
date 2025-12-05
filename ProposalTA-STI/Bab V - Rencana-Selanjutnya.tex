@@ -1,0 +1,100 @@
+% ==========================================
+% BAB V RENCANA SELANJUTNYA
+% ==========================================
+\chapter{RENCANA SELANJUTNYA}
+\label{chap:rencana-selanjutnya}
+Bab ini membahas rencana penelitian selanjutnya dalam mengimplementasikan tahapan implementasi dan evaluasi rancangan fitur \textit{Compare} pada aplikasi Shopee, yang bertujuan untuk meningkatkan efisiensi serta mendukung pengguna dalam proses pengambilan keputusan saat berbelanja daring. Pembahasan mencakup rencana implementasi yang menjelaskan langkah-langkah penerapan serta alat yang dibutuhkan, rencana evaluasi yang menguraikan metode pengujian dan kriteria keberhasilan dalam menilai efektivitas rancangan, serta analisis risiko yang mengidentifikasi potensi kendala beserta strategi mitigasi yang dapat dilakukan selama proses pengembangan dan pengujian berlangsung. Melalui bab ini, diharapkan proses implementasi dan evaluasi dapat berjalan secara sistematis dan terukur, sehingga hasil yang diperoleh mampu memberikan kontribusi nyata terhadap peningkatan \textit{user experience} pengguna Shopee.
+
+\section{Rencana Implementasi}
+
+Rencana implementasi bertujuan untuk menggambarkan langkah-langkah yang akan dilakukan dalam membangun dan menguji \textit{prototype} fitur \textit{Compare} pada aplikasi Shopee. Proses ini melibatkan beberapa tahapan yang berorientasi pada tahapan \textit{User-Centered Design} (\textit{UCD}) agar hasil rancangan sesuai dengan kebutuhan pengguna.
+
+\subsection{Langkah-langkah Implementasi}
+
+Bagian implementasi ini mengikuti tahapan \textit{User-Centered Design} (\textit{UCD}) sehingga seluruh proses yang dilakukan berfokus pada kebutuhan, konteks, serta keterlibatan pengguna secara berkelanjutan. Pada tahap ini, sistem dirancang menggunakan kombinasi perangkat lunak seperti \textit{Figma} untuk pembuatan \textit{wireframe} dan \textit{high-fidelity prototype}, aplikasi draw.io atau Canva untuk penggambaran alur kerja (\textit{task flow}), serta \textit{Google Sheets} untuk dokumentasi \textit{requirement} dan hasil temuan. Tidak terdapat kebutuhan perangkat keras khusus selain laptop standar dengan spesifikasi minimal prosesor i5 dan RAM 8GB untuk memastikan proses desain dan \textit{prototyping} berjalan lancar. Data yang digunakan mencakup hasil kuesioner awal, observasi penggunaan Shopee, serta umpan balik dari \textit{user testing} menggunakan metrik seperti \textit{Time on Task}, \textit{SUS}, dan \textit{SEQ}. Orang yang terlibat dalam implementasi terdiri dari peneliti/designer dan beberapa pengguna yang mewakili target user (aktif mencari produk, terbiasa dengan \textit{marketplace}). Lingkungan pengujian dilakukan secara \textit{remote} dan \textit{in-person}, bergantung pada ketersediaan partisipan, dengan kondisi terkontrol agar pengguna dapat mencoba \textit{prototype} melalui \textit{browser} tanpa distraksi. Seluruh langkah teknis, mulai dari penyusunan alur proses, pembuatan solusi visual, hingga evaluasi interaksi, disusun secara sistematis sesuai kerangka \textit{UCD} untuk memastikan solusi yang dihasilkan dapat digunakan secara efektif, efisien, dan sesuai tujuan pengguna.
+
+\subsection{\textit{Timeline} Pengerjaan}
+
+Proses penelitian pengguna untuk fitur \textit{Compare} ini dibagi menjadi beberapa fase dengan estimasi waktu sebagai berikut:
+
+\begin{enumerate}
+	\item Fase Persiapan (2 minggu)
+	\begin{enumerate}
+		\item Menentukan tujuan penelitian dan menyusun metode yang digunakan.
+		\item Menyusun panduan pertanyaan dan alat bantu seperti kuesioner.
+		\item Merekrut partisipan sesuai dengan demografi target pengguna Shopee.
+	\end{enumerate}
+	
+	\item Fase Pelaksanaan (5 minggu)
+	\begin{enumerate}
+		\item Melakukan penyebaran survei untuk memahami perilaku pengguna dalam membandingkan produk.
+		\item Mengumpulkan data kuantitatif dan kualitatif dari responden.
+		\item Mendokumentasikan hasil penelitian untuk dianalisis lebih lanjut.
+	\end{enumerate}
+	
+	\item Fase Analisis dan Penyusunan Laporan (4 minggu)
+	\begin{enumerate}
+		\item Mengolah data untuk menemukan pola, kebutuhan, dan ekspektasi pengguna terhadap fitur perbandingan.
+		\item Menyusun laporan hasil temuan, \textit{user persona}, dan rekomendasi perbaikan desain interaksi.
+	\end{enumerate}
+	
+	\item Fase Finalisasi (2 minggu)
+	\begin{enumerate}
+		\item Menyimpulkan hasil penelitian dan merumuskan rekomendasi desain fitur \textit{Compare} yang efisien dan intuitif.
+		\item Menyusun saran implementasi untuk tahap pengujian \textit{prototype} berikutnya.
+	\end{enumerate}
+\end{enumerate}
+
+\section{Analisis Risiko}
+
+Dalam proses implementasi dan evaluasi, terdapat beberapa risiko potensial yang dapat mempengaruhi keberhasilan penelitian. Berikut analisis risiko dan strategi mitigasi yang dilakukan secara realistis:
+
+\begin{longtable}{|p{4cm}|p{4cm}|p{6cm}|}
+	\caption{Analisis Risiko dan Strategi Mitigasi}\label{tbl:analisis_risiko} \\ \hline
+	\textbf{Potensi Risiko} & \textbf{Dampak} & \textbf{Strategi Mitigasi} \\ \hline
+	\endfirsthead
+	\caption{Analisis Risiko dan Strategi Mitigasi (lanjutan)} \\ \hline
+	\textbf{Potensi Risiko} & \textbf{Dampak} & \textbf{Strategi Mitigasi} \\ \hline
+	\endhead
+	\hline \multicolumn{3}{r}{\textit{Bersambung ke halaman berikutnya}} \\
+	\endfoot
+	\hline
+	\endlastfoot
+	
+	Keterbatasan partisipan uji coba & Hasil pengujian tidak representatif &
+	\begin{enumerate}
+		\item Rekrut partisipan dari komunitas pengguna aktif Shopee.
+		\item Gunakan media sosial dan forum \textit{e-commerce} untuk menjangkau lebih banyak pengguna.
+	\end{enumerate} \\ \hline
+	
+	Respon bias dalam kuesioner \textit{SUS} dan \textit{USE} & Data subjektif menjadi tidak valid &
+	\begin{enumerate}
+		\item Gunakan pengamatan langsung (\textit{observasi}) untuk melengkapi hasil kuesioner.
+		\item Lakukan \textit{triangulation} data antara hasil kuantitatif dan kualitatif.
+	\end{enumerate} \\ \hline
+	
+	Kesalahan interpretasi pengguna terhadap \textit{prototype} & Hasil pengujian tidak sesuai realitas aplikasi &
+	\begin{enumerate}
+		\item Berikan konteks dan instruksi jelas sebelum \textit{testing} dimulai.
+		\item Pastikan desain \textit{prototype} menyerupai pengalaman nyata di Shopee.
+	\end{enumerate} \\ \hline
+	
+	Kesulitan teknis saat uji coba \textit{daring} & Pengujian tidak dapat dilakukan dengan lancar &
+	\begin{enumerate}
+		\item Siapkan \textit{backup file} offline \textit{prototype}.
+		\item Gunakan platform alternatif seperti \textit{UsabilityHub} atau \textit{Maze}.
+	\end{enumerate} \\ \hline
+	
+	Perbedaan perangkat pengguna (layar, OS, versi aplikasi) & Pengalaman pengguna tidak konsisten &
+	\begin{enumerate}
+		\item Lakukan \textit{testing} di berbagai perangkat (\textit{mobile} dan \textit{web}).
+		\item Gunakan format \textit{responsive design preview} di \textit{Figma}.
+	\end{enumerate} \\ \hline
+	
+	Hasil uji tidak menunjukkan peningkatan signifikan & Desain perlu direvisi ulang &
+	\begin{enumerate}
+		\item Lakukan \textit{iterative testing} untuk mengidentifikasi area perbaikan.
+		\item Prioritaskan fitur dengan dampak paling besar terhadap efisiensi.
+	\end{enumerate} \\ \hline
+	
+\end{longtable}
